@@ -23,3 +23,4 @@ d8b58dc2c63a0c65cd1c20d03b88601d9eede0dd 4.2 added new channels including family
 c49a5c33925d24af12c6f641aa7b8d1f5b23583a 4.4 Fixed the gap in the middle of streams in theater mode
 
 29677f4dd4652e01f40c07b6eedb40c9902447bd 5.0 Added a Twitch dropdown menu
+75570974b7108c647c0a564a4eecd71a7893b6a4 5.1 Fixed twtich streams not loading
