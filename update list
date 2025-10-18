@@ -2,8 +2,8 @@ eb1bacfe8c5ca694db4138797ed0b1c3b21ca799 1.0 main first update
 
 5879ddd0d0ed2cb9f7d6d1c59b0ae4c5b98758d4 2.0 add theator mode
 4c5bb29e1b1f679e9fa2c823b38583824c8d950a 2.1 fixed a bug having it say youtube stream
-7b2cd659a1c3e1ee51be03fe40a3dddb6b828994 2.2 small bug fixes
-0d53600ad5515265500873fd2e1be0c81adc9aee 2.3 small bug fixes
+7b2cd659a1c3e1ee51be03fe40a3dddb6b828994 2.2 Small bug fixes (fixed the streams not loading and some minor bugs)
+0d53600ad5515265500873fd2e1be0c81adc9aee 2.3 Small bug fixes (fixed the 4 streams button being funny)
 cb5447e671a5bdb6f6e9cd3d30c915d6cd04ad4a 2.4 small bug fixes and small update that later got removed
 3bb08c7edfa501ba1b0b1da2fa304f00890c3c87 2.5 small bug fixes
 c40c2fe5968f825fa1a3e29e4b7f49edee2be4bb 2.6 small bug fixes
