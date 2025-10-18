@@ -1,4 +1,5 @@
 eb1bacfe8c5ca694db4138797ed0b1c3b21ca799 1.0 main first update
+
 5879ddd0d0ed2cb9f7d6d1c59b0ae4c5b98758d4 2.0 add theator mode
 4c5bb29e1b1f679e9fa2c823b38583824c8d950a 2.1 fixed a bug having it say youtube stream
 7b2cd659a1c3e1ee51be03fe40a3dddb6b828994 2.2 small bug fixes
@@ -26,3 +27,5 @@ c49a5c33925d24af12c6f641aa7b8d1f5b23583a 4.4 Fixed the gap in the middle of stre
 75570974b7108c647c0a564a4eecd71a7893b6a4 5.01 Fixed twtich streams not loading
 d151a4a3a8b68066ac36f1dc1d37a6da4efd9842 5.1 Added a announcement banner
 314491e456d1112774aff5d2ed8d7d1ab9d232e2 5.2 Moved the buttons at the top to align and fixed the stream gap in theater mode.
+
+3e78748eee780c7f4405cbc4287d84af9ad3d1e9 6.0 Added a favorites dropdown and a history dropdown that will save to your clients cookies. Added shortcuts (Shift + ? to open the menu)
