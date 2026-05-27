@@ -1,13 +1,16 @@
-3/2/26 52550fec95e91e7cd407118f5889668509a285ef 1.0
-3/3/26 fdaf30a53e16340f60099323948a630aad4164cd 
-3/5/26 254d41e8580bae6d8dc8b99a5209b7780f52a765
-3/6/26 cefe7b1974892ec7f78101cce2a0445489f1340d
-3/6/26 bb363fc4cf65c52d11793fa504b1205799c644fb
-3/6/26 1f97f51aa28ee3026ad1a0469039d2cee7f65b33
-3/6/26 26ed5aaee47635ea733e7653a87315c1a2b06247
-3/16/26 aceff4b765f2a574e39e9f93a762d379440b8b88
-3/16/26 de3f305e16daabb4e8e7c9a6262355555217a136
-3/17/26 66586e453f9d445f978acb55a1b675ce981970b3
-3/17/26 833048f606810f502fac0cc90f3303e890af1ff6
-3/18/26 6a0bc1e44460d678a72560373d33bd0e18c0e274
-5/26/26 f66becaf175feef331074b7c599506f2450d224d
+3/2/26 52550fec95e91e7cd407118f5889668509a285ef 1.0 First verison and preview of hidden character injector
+3/3/26 fdaf30a53e16340f60099323948a630aad4164cd 1.1 Changed how it looks | Added a how to 
+
+3/5/26 254d41e8580bae6d8dc8b99a5209b7780f52a765 2.0 Changed the looks to how it look today big ui overhal
+3/6/26 cefe7b1974892ec7f78101cce2a0445489f1340d 2.1 Added a max amount of edits until an ad
+3/6/26 bb363fc4cf65c52d11793fa504b1205799c644fb 2.2 Made the edits to 3 to 10
+3/6/26 1f97f51aa28ee3026ad1a0469039d2cee7f65b33 2.3 Changed how the ad looks
+3/6/26 26ed5aaee47635ea733e7653a87315c1a2b06247 2.4 Add adblock detection modal
+3/16/26 aceff4b765f2a574e39e9f93a762d379440b8b88 2.5 Added the random button | Fixed footer
+3/16/26 de3f305e16daabb4e8e7c9a6262355555217a136 2.51 Removed comments from code
+3/17/26 66586e453f9d445f978acb55a1b675ce981970b3 2.6 Made a favicon.ico insted of just a emoji
+3/17/26 833048f606810f502fac0cc90f3303e890af1ff6 2.7 Changed links | add an anouncment
+3/18/26 6a0bc1e44460d678a72560373d33bd0e18c0e274 2.8 Added max button
+
+5/26/26 f66becaf175feef331074b7c599506f2450d224d 3.0 Changed how it looks slightly to fit the whole screen | Changed the preset settings and defult setting | Fixed footer | Added to vercel
+5/27/26 bdf32a6f0e4e33b45b8e34d13f2e62799ceab81b 3.1 Added custom presets | added custom notifcations | Fixed bug with max button | obsucated js
