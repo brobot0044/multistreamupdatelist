@@ -34,3 +34,4 @@
 
 5/12/26  1532e2c9f8c0516f3db6b8de8b9480ba0fca52a2 7.0 Final Major Update | Removed the Twitch feature | Removed the User count | Fixed stream gap in theater (finally) | Added a refresh all button | Added a conformation for refresh and reset all streams | Made the site fit a 1536 x 695 browser size (will make it adapt later, this is just my size) | Made the dropdowns better looking and physics | Made the load stream better (Might change a little in the future) | Add a streams button to the right of github, will link to a pirated sports site and others soon
 5/12/25  576aa7fed0123ab5b02dbb3f14aa6a14621f421c 7.1 Minor changes | Created a thing to show the users the shortcuts | Added symbols all the buttons that were missing them | Made the load stream box bigger | Made the streams dropdown in the top left show streams | Made the announcment bar dissapear after a couple of secs
+5/29/26 267966cb2134c02b88ca769ec3c0bb7c486c4b76 7.2 Obfuscated javascript
