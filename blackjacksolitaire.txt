@@ -16,4 +16,4 @@
 
 10/16/26 cd1125c3e21a36425c2afdd2af1c57b3f3d9e706 5.0 Added a economy! Cases, money after each game, new skins, profile, name colors, and more!
 10/16/26 1434607a89dbb683e0ee1d63ee2d56254d6ec6b2 5.1 50% cheaper cases, made history seeds auto load, fixed daily leaderboard sync, blocked copy deck until they beat that round
-10/16/26  5.2 fixed seed to paste anything and be able to paste raw decks, bigger collection page
+10/16/26 96e91b0a970a506cfbe5bcfad69603df7b0b545a 5.2 fixed seed to paste anything and be able to paste raw decks, bigger collection page
