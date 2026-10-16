@@ -19,3 +19,5 @@
 10/16/26 96e91b0a970a506cfbe5bcfad69603df7b0b545a 5.2 fixed seed to paste anything and be able to paste raw decks, bigger collection page
 
 10/16/26 18186b8920fa1d5e17c7996b14f21f71fd51bb8c 6.0 Added xp, login streaks, new achievements 
+10/16/26 b16a95aa903387667a8242ca70295cd750d7fb12 6.1 Daily rewards
+10/16/26 dbf1f0d998c0e73b03ff34ff03511a944ea76219 6.2 Added Halloween case! LIMITED EDITION
