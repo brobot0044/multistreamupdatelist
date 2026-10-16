@@ -1,18 +1,19 @@
 10/12/26 a2ac5475b011596ce6680b38a7accd0196f8a1ff 1.0 first push
-10/12/26 4096061d39a8a77ff4ce1d988ae0e4998ef569f2
-10/12/26 39b4ee9a9b3caf447655596c5cf0ab7b3f2cfd0f
-10/12/26 67d4ad1b4071eb26fc438ab5bf3cfa6cd2c96608
-10/12/26 778b59cb25bb08ee6f4ace4f6f076f78db863968
+10/12/26 4096061d39a8a77ff4ce1d988ae0e4998ef569f2 1.1 moved leaderboard to the left side, added copy right
+10/12/26 39b4ee9a9b3caf447655596c5cf0ab7b3f2cfd0f 1.2 no scroll, mobile support
+10/12/26 67d4ad1b4071eb26fc438ab5bf3cfa6cd2c96608 1.3 added the hint button
+10/12/26 778b59cb25bb08ee6f4ace4f6f076f78db863968 1.4 minor changes
 
-10/13/26 47541312e05d0929c243651d64885226eaf26c9c
+10/13/26 47541312e05d0929c243651d64885226eaf26c9c 2.0 Huge changes! Connected to backend, added daily challenge, skins, achievements, profile, settings
+10/14/26 daf0c19025a3343961da16e292b609a2d9a57f5e 2.1 Added share score, players menu
+10/14/26 e59a2896198f2fdc04ce7df4f4e074f71626539d 2.2 Removed clear selection until over 21, moved share score and new game after beating a level
 
-10/14/26 daf0c19025a3343961da16e292b609a2d9a57f5e
-10/14/26 e59a2896198f2fdc04ce7df4f4e074f71626539d
-10/14/26 0f84cb7671f8e3488bed394c77c155697a144291
-10/14/26 6346ee9f3d0e746cdfd0fa153738d23878ce1583
+10/14/26 0f84cb7671f8e3488bed394c77c155697a144291 3.0 Added seeds to every game, pulse on my copyright afrer beating a level, player number more subtle
+10/14/26 6346ee9f3d0e746cdfd0fa153738d23878ce1583 3.1 minor changes
 
-10/15/26 ac1c4bc11dc13a7951d284936fe215e283125cfe
-10/15/26 a4980441b77ebb5b7bc6885c7ef7c6dd8aa4235e
+10/15/26 ac1c4bc11dc13a7951d284936fe215e283125cfe 4.0 added # of games played, countdown until next daily challenge, name change, seeds in history, daily seed lock, avg score on profile, hide hint button on daily, fixed going back on daily games
+10/15/26 a4980441b77ebb5b7bc6885c7ef7c6dd8aa4235e 4.1 added a how to play and no limit of card size
 
-10/16/26 cd1125c3e21a36425c2afdd2af1c57b3f3d9e706
-10/16/26 1434607a89dbb683e0ee1d63ee2d56254d6ec6b2
+10/16/26 cd1125c3e21a36425c2afdd2af1c57b3f3d9e706 5.0 Added a economy! Cases, money after each game, new skins, profile, name colors, and more!
+10/16/26 1434607a89dbb683e0ee1d63ee2d56254d6ec6b2 5.1 50% cheaper cases, made history seeds auto load, fixed daily leaderboard sync, blocked copy deck until they beat that round
+10/16/26  5.2 fixed seed to paste anything and be able to paste raw decks, bigger collection page
