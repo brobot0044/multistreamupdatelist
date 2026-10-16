@@ -21,3 +21,4 @@
 10/16/26 18186b8920fa1d5e17c7996b14f21f71fd51bb8c 6.0 Added xp, login streaks, new achievements 
 10/16/26 b16a95aa903387667a8242ca70295cd750d7fb12 6.1 Daily rewards
 10/16/26 dbf1f0d998c0e73b03ff34ff03511a944ea76219 6.2 Added Halloween case! LIMITED EDITION
+10/16/26 15000c58efbd2608cd393aedbfd6a12bc958c401 6.3 Fixed some colors not being centered, made rainbow color animated, moved wipe player data to settings
