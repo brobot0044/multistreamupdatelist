@@ -23,3 +23,4 @@
 10/16/26 dbf1f0d998c0e73b03ff34ff03511a944ea76219 6.2 Added Halloween case! LIMITED EDITION
 10/16/26 15000c58efbd2608cd393aedbfd6a12bc958c401 6.3 Fixed some colors not being centered, made rainbow color animated, moved wipe player data to settings
 10/16/26 49366f94ca7fba922d278cd93f60b7fbb8983c47 6.4 Fast case opening, show if you own an item is possible rewards
+10/16/26 bc7f1c7cbe414997c8a73ce13ef6266bcbd3e86a 6.5 Added daily challenges
