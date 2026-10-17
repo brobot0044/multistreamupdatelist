@@ -26,3 +26,4 @@
 10/16/26 bc7f1c7cbe414997c8a73ce13ef6266bcbd3e86a 6.5 Added daily challenges
 10/17/26 56f8bba48ae6c561ab039d591598263eec166951 6.6 Added case opening sound effects and moved close button everywhere
 10/17/26 42dfc58948a730c3fe31547f4061b9be86fa40ab 6.7 Added a announcement bar (can disable in settings)
+10/17/26 4667b440ebb48f46a93a6424770023f5f8c73309 6.8 Made all the cases 50% cheaper and doubled the amount payed from playing
