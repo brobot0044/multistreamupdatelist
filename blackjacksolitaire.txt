@@ -27,3 +27,5 @@
 10/17/26 56f8bba48ae6c561ab039d591598263eec166951 6.6 Added case opening sound effects and moved close button everywhere
 10/17/26 42dfc58948a730c3fe31547f4061b9be86fa40ab 6.7 Added a announcement bar (can disable in settings)
 10/17/26 4667b440ebb48f46a93a6424770023f5f8c73309 6.8 Made all the cases 50% cheaper and doubled the amount payed from playing
+10/18/26 5d3fbeee684916e65428100a021d64d147e9727c 6.9 Added, progrees bar tracker for each case, show how many times you've gotten a specific item in a case, cant close the case opening animation screen
+10/18/26 ab32126a7beaa8773657cc4aa1b94e90abe89160 6.10 Added how to get coins over hover in collection page, toast notifications don't stack anymore
