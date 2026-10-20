@@ -33,4 +33,5 @@
 10/19/26 f25a1fff4a659e3facd687ebd84c98661709042f 6.12 Hide completed achievements, Notify players whenever they beat a previous best, bonus for being first in daily, weekly, and daily challenges, added lucky daily spin
 10/19/26 a2ec798d668a92a83ae43ab0124e25a7c5c8cb66 6.13 Moved the daily challenge just to the leaderboard, same with the timer, moved daily quests under history, moved lucky spin also under daily quests, lucky spin hides after no more and pulse if you have one
 
-10/20/19  7.0 Two separate models for profiles, profile customization, banners, frames, badges, and decorations. fix being able to go back on previous daily challenge days, weekly countdown, fix random game to daily on leaderboard, blocks non cookie users from creating a account, bigger game cards, made a new game ending screen
+10/20/26 4bab0ff1c875302483d13b86491d1e1c582a35e2 7.0 Two separate models for profiles, profile customization, banners, frames, badges, and decorations. fix being able to go back on previous daily challenge days, weekly countdown, fix random game to daily on leaderboard, blocks non cookie users from creating a account, bigger game cards, made a new game ending screen
+10/20/26 aed50bf4645d5bec2f5942bf5ffe3b5bbe92a133 7.01 Quick bug fixes, be able to view other player profiles(got broken) fix spacing and color format
