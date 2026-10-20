@@ -31,3 +31,4 @@
 10/18/26 ab32126a7beaa8773657cc4aa1b94e90abe89160 6.10 Added how to get coins over hover in collection page, toast notifications don't stack anymore
 10/19/26 80460c1f72efef82b3254f289f94a42dd17ce107 6.11 Fixed daily leaderboard to random change, toast notification when you finish a daily quest, claim all button on claim quests, fixed case opening animation working on mobile
 10/19/26 f25a1fff4a659e3facd687ebd84c98661709042f 6.12 Hide completed achievements, Notify players whenever they beat a previous best, bonus for being first in daily, weekly, and daily challenges, added lucky daily spin
+10/19/26 a2ec798d668a92a83ae43ab0124e25a7c5c8cb66 6.13 Moved the daily challenge just to the leaderboard, same with the timer, moved daily quests under history, moved lucky spin also under daily quests, lucky spin hides after no more and pulse if you have one
