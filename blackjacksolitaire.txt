@@ -35,3 +35,4 @@
 
 10/20/26 4bab0ff1c875302483d13b86491d1e1c582a35e2 7.0 Two separate models for profiles, profile customization, banners, frames, badges, and decorations. fix being able to go back on previous daily challenge days, weekly countdown, fix random game to daily on leaderboard, blocks non cookie users from creating a account, bigger game cards, made a new game ending screen
 10/20/26 aed50bf4645d5bec2f5942bf5ffe3b5bbe92a133 7.01 Quick bug fixes, be able to view other player profiles(got broken) fix spacing and color format
+10/20/26 d65aede9a0febf260951dc87e5ebd70b41da5713 7.1 Change shop layout categories, merged profiles and customize, retired cases, spent counter
