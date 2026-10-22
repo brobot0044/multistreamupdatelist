@@ -37,3 +37,5 @@
 10/20/26 aed50bf4645d5bec2f5942bf5ffe3b5bbe92a133 7.0.1 Quick bug fixes, be able to view other player profiles(got broken) fix spacing and color format
 10/20/26 d65aede9a0febf260951dc87e5ebd70b41da5713 7.1 Change shop layout categories, merged profiles and customize, retired cases, spent counter
 10/20/26 9bc1c33c4219d219f8c260a4797eb6c360c9ba47 7.1.1 Small bug fix, be able to see other player profile cosmetics
+10/21/26 65c54c7835e438955ec0f2c9e1ec6668607d574c 7.2 Added a Thanksgiving Case (2 Cards, 3 colors, 3 profile, 2 profile frame, 1 profile background, 1 profile badge)
+10/21/26 3d65cb3fd278ff588e568fcf4b2f04e8a1423380 7.3 Added streaks, added verified account badge, add active player count
