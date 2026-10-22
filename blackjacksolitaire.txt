@@ -41,3 +41,4 @@
 10/21/26 3d65cb3fd278ff588e568fcf4b2f04e8a1423380 7.3 Added streaks, added verified account badge, add active player count
 10/22/26 7742e5da75c92e44f33bfa6cb12c22bc14d6bbe4 7.4 Added connection meter top right, made verify logo smaller and not show on leaderboard, show how much players have earned and spent, sound settings
 10/22/26 2c147d6a682e505e790a17230e6219f1e86e8744 7.5 Made a dropdown for sound settings, merged animations and card animations, fixed wiping player data, add a recovery code, coins should take old data now
+10/22/26  7.6 Added a full on report system with a backend that I can go and take action on that user if I need
