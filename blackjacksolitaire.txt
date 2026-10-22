@@ -39,3 +39,4 @@
 10/20/26 9bc1c33c4219d219f8c260a4797eb6c360c9ba47 7.1.1 Small bug fix, be able to see other player profile cosmetics
 10/21/26 65c54c7835e438955ec0f2c9e1ec6668607d574c 7.2 Added a Thanksgiving Case (2 Cards, 3 colors, 3 profile, 2 profile frame, 1 profile background, 1 profile badge)
 10/21/26 3d65cb3fd278ff588e568fcf4b2f04e8a1423380 7.3 Added streaks, added verified account badge, add active player count
+10/22/26 7742e5da75c92e44f33bfa6cb12c22bc14d6bbe4 7.4 Added connection meter top right, made verify logo smaller and not show on leaderboard, show how much players have earned and spent
