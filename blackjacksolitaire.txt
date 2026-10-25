@@ -42,4 +42,4 @@
 10/22/26 7742e5da75c92e44f33bfa6cb12c22bc14d6bbe4 7.4 Added connection meter top right, made verify logo smaller and not show on leaderboard, show how much players have earned and spent, sound settings
 10/22/26 2c147d6a682e505e790a17230e6219f1e86e8744 7.5 Made a dropdown for sound settings, merged animations and card animations, fixed wiping player data, add a recovery code, coins should take old data now
 10/22/26 47be68f2801f0a5c1414750f5743c7d2c1e25272 7.6 Added a full on report system with a backend that I can go and take action on that user if I need
-10/23/26 ec08243fbd9b065da12fbe47d68c9d13a94b102b 7.7 Changed a lot of features with admin portal, verified accounts cant be wiped
+10/23/26 ec08243fbd9b065da12fbe47d68c9d13a94b102b 7.7 Changed a lot of features with admin portal, verified accounts cant be wiped 
