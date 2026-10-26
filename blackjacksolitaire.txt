@@ -43,3 +43,4 @@
 10/22/26 2c147d6a682e505e790a17230e6219f1e86e8744 7.5 Made a dropdown for sound settings, merged animations and card animations, fixed wiping player data, add a recovery code, coins should take old data now
 10/22/26 47be68f2801f0a5c1414750f5743c7d2c1e25272 7.6 Added a full on report system with a backend that I can go and take action on that user if I need
 10/23/26 ec08243fbd9b065da12fbe47d68c9d13a94b102b 7.7 Changed a lot of features with admin portal, verified accounts cant be wiped 
+10/26/26 d6549ef1e7761c6ef0f1435fd32740e8ba3ae409 7.8 Added download and upload data, and revamped settings page
