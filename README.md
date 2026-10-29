@@ -4,4 +4,4 @@ Multi Stream (7.3) = updatelist.txt
 
 Hidden char (3.1)  = hiddenupdate.txt  
 
-Blackjack Solitaire (5.2) = blackjacksolitaire.txt
+Blackjack Solitaire (7.8) = blackjacksolitaire.txt
