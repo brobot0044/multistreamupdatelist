@@ -45,3 +45,4 @@
 10/23/26 ec08243fbd9b065da12fbe47d68c9d13a94b102b 7.7 Changed a lot of features with admin portal, verified accounts cant be wiped 
 10/26/26 d6549ef1e7761c6ef0f1435fd32740e8ba3ae409 7.8 Added download and upload data, and revamped settings page
 11/3/26  77823b5931d834bead0180a919e00c5e6f633202 7.9 Added a custom favicon
+11/6/26  99161d2f0894c9578e6706a0cbf591ac310db7ca 7.9.1 Changed copyright to right link
