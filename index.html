@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -40,60 +41,94 @@ code{font-size:13px}
 <div id="list"></div>
 </main>
 <a id="copyright" href="https://github.com/brobot0044" target="_blank" rel="noopener">&copy; brobot0044</a>
+
 <script>
 const REPO_BASE="https://github.com/VenomousRhyme41/";
+
 const sites=[
-{name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",file:"blackjacksolitaire.txt"},
-{name:"Earnings Tracker",repo:"Earnings-tracker",file:"earningstracker.txt"},
-{name:"Hidden Character Injector",repo:"Hidden-Character-Injector",file:"hiddenupdate.txt"},
-{name:"Multi Stream",repo:"Multi-Stream-Viewer",file:"updatelist.txt"}
+{name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",url:"https://updatelist.vercel.app/blackjacksolitaire.txt"},
+{name:"Earnings Tracker",repo:"Earnings-tracker",url:"https://updatelist.vercel.app/earningstracker.txt"},
+{name:"Hidden Character Injector",repo:"Hidden-Character-Injector",url:"https://updatelist.vercel.app/hiddenupdate.txt"},
+{name:"Multi Stream",repo:"Multi-Stream-Viewer",url:"https://updatelist.vercel.app/updatelist.txt"}
 ];
+
 const tabs=document.getElementById("tabs");
 const list=document.getElementById("list");
 const repo=document.getElementById("repo");
 const cache={};
 let cur=0;
-function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+
+function esc(s){
+return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+
 function parse(text){
-return text.split("\n").map(l=>l.trim()).filter(Boolean).map(l=>{
-const m=l.match(/^(\S+)\s+([0-9a-f]{40})\s*(.*)$/);
+return text.split(/\r?\n/).map(l=>l.trim()).filter(Boolean).map(l=>{
+const m=l.match(/^(\S+)\s+([0-9a-f]{40})\s+(\d+(?:\.\d+)*)\s+(.*)$/i);
 if(!m)return null;
-const v=m[3].match(/^(\d+(?:\.\d+)*)\s*(.*)$/);
-return{date:m[1],hash:m[2],ver:v?v[1]:"",msg:v?v[2]:m[3]};
+return{date:m[1],hash:m[2],ver:m[3],msg:m[4]};
 }).filter(Boolean).reverse();
 }
+
 function load(i){
-const s=sites[i];
 if(!cache[i]){
-cache[i]=fetch("/data/"+s.file,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(parse).catch(e=>{delete cache[i];throw e});
+const s=sites[i];
+const url=s.url||("/"+s.file);
+
+cache[i]=fetch(url,{cache:"no-cache"})
+.then(r=>{
+if(!r.ok)throw new Error(r.status);
+return r.text();
+})
+.then(parse)
+.catch(e=>{
+delete cache[i];
+throw e;
+});
 }
 return cache[i];
 }
+
 function render(i,rows){
 const s=sites[i];
-list.innerHTML=rows.length?rows.map(e=>'<div class="row"><span>'+esc(e.date)+'</span><span><a href="'+REPO_BASE+s.repo+'/commit/'+e.hash+'" target="_blank" rel="noopener"><code>'+e.hash.slice(0,7)+'</code></a></span><span>'+esc(e.ver)+'</span><span>'+esc(e.msg)+'</span></div>').join(""):'<div class="msg">No updates yet.</div>';
+
+list.innerHTML=rows.length?rows.map(e=>
+'<div class="row">'+
+'<span>'+esc(e.date)+'</span>'+
+'<span><a href="'+REPO_BASE+s.repo+'/commit/'+encodeURIComponent(e.hash)+'" target="_blank" rel="noopener"><code>'+esc(e.hash.slice(0,7))+'</code></a></span>'+
+'<span>'+esc(e.ver)+'</span>'+
+'<span>'+esc(e.msg)+'</span>'+
+'</div>'
+).join(""):'<div class="msg">No updates yet.</div>';
+
 list.scrollTop=0;
 }
+
 async function show(i){
 cur=i;
 const s=sites[i];
+
 [...tabs.querySelectorAll("button")].forEach((b,j)=>b.classList.toggle("on",i===j));
+
 repo.innerHTML='<a href="'+REPO_BASE+s.repo+'" target="_blank" rel="noopener">'+REPO_BASE+s.repo+'</a>';
-history.replaceState(null,"","#"+s.repo);
+
 list.innerHTML='<div class="msg">Loading...</div>';
+
 try{
 const rows=await load(i);
 if(cur===i)render(i,rows);
 }catch(e){
-if(cur===i)list.innerHTML='<div class="msg">Could not load '+esc(s.file)+'.</div>';
+if(cur===i)list.innerHTML='<div class="msg">Could not load updates. Check the text file URL.</div>';
 }
 }
+
 sites.forEach((s,i)=>{
 const b=document.createElement("button");
 b.textContent=s.name;
 b.onclick=()=>show(i);
 tabs.appendChild(b);
 });
+
 document.addEventListener("keydown",e=>{
 if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
 if(e.key!=="ArrowLeft"&&e.key!=="ArrowRight")return;
@@ -101,14 +136,19 @@ e.preventDefault();
 const d=e.key==="ArrowRight"?1:-1;
 show((cur+d+sites.length)%sites.length);
 });
+
 document.addEventListener("copy",e=>{
-const n=getSelection().anchorNode,el=n&&(n.nodeType===1?n:n.parentElement);
+const n=getSelection().anchorNode;
+const el=n&&(n.nodeType===1?n:n.parentElement);
 if(!(el&&el.closest&&el.closest(".row")))e.preventDefault();
 });
+
 document.addEventListener("cut",e=>e.preventDefault());
 document.addEventListener("dragstart",e=>e.preventDefault());
+
 const start=sites.findIndex(s=>s.repo===location.hash.slice(1));
 show(start<0?0:start);
+
 sites.forEach((s,i)=>load(i).catch(()=>{}));
 </script>
 </body>
