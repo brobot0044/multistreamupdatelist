@@ -4,21 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Update Lists</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Crect x='7' y='9' width='18' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='7' y='14.5' width='18' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='7' y='20' width='11' height='3' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#fff;--fg:#111;--mute:#666;--line:#ddd;--link:#0645ad}
-@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--mute:#999;--line:#2a2a2a;--link:#7ab4ff}}
+:root{color-scheme:dark;--bg:#000;--fg:#eee;--mute:#888;--line:#222;--link:#7ab4ff;--accent:#ffb067;--on-accent:#000;--panel:#0a0a0a}
 *{box-sizing:border-box}
-body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
-main{max-width:820px;margin:0 auto}
+html,body{height:100%}
+body{margin:0;padding:24px 16px 32px;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.row,.row *{-webkit-user-select:text;user-select:text}
+img,svg,a{-webkit-user-drag:none}
+main{max-width:820px;height:100%;margin:0 auto;display:flex;flex-direction:column;min-height:0}
 h1{font-size:22px;margin:0 0 16px}
-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-button{font:inherit;padding:6px 12px;border:1px solid var(--line);background:none;color:var(--fg);border-radius:6px;cursor:pointer}
-button.on{background:var(--fg);color:var(--bg)}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+button{font:inherit;padding:6px 12px;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:6px;cursor:pointer;transition:border-color .12s,color .12s}
+button:hover{border-color:var(--accent);color:var(--accent)}
+button.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a{color:var(--link)}
 .repo{margin:0 0 12px}
-.row{display:grid;grid-template-columns:80px 90px 50px 1fr;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+#list{flex:1;min-height:0;overflow-y:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 14px;scrollbar-width:thin;scrollbar-color:var(--accent) transparent}
+.row{display:grid;grid-template-columns:80px 90px 50px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:none}
 .row span:first-child,.row span:nth-child(3){color:var(--mute)}
 code{font-size:13px}
+.msg{color:var(--mute);padding:14px 0}
+#copyright{position:fixed;bottom:8px;right:14px;font-size:11px;color:var(--mute);z-index:1001;text-decoration:none}
+#copyright:hover{color:var(--fg)}
 @media(max-width:600px){.row{grid-template-columns:1fr 1fr}.row span:last-child{grid-column:1/-1}}
 </style>
 </head>
@@ -29,123 +39,54 @@ code{font-size:13px}
 <p class="repo" id="repo"></p>
 <div id="list"></div>
 </main>
+<a id="copyright" href="https://github.com/brobot0044" target="_blank" rel="noopener">&copy; brobot0044</a>
 <script>
+const REPO_BASE="https://github.com/VenomousRhyme41/";
 const sites=[
-{name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",data:`10/12/26 a2ac5475b011596ce6680b38a7accd0196f8a1ff 1.0 first push
-10/12/26 4096061d39a8a77ff4ce1d988ae0e4998ef569f2 1.1 moved leaderboard to the left side, added copy right
-10/12/26 39b4ee9a9b3caf447655596c5cf0ab7b3f2cfd0f 1.2 no scroll, mobile support
-10/12/26 67d4ad1b4071eb26fc438ab5bf3cfa6cd2c96608 1.3 added the hint button
-10/12/26 778b59cb25bb08ee6f4ace4f6f076f78db863968 1.4 minor changes
-10/13/26 47541312e05d0929c243651d64885226eaf26c9c 2.0 Huge changes! Connected to backend, added daily challenge, skins, achievements, profile, settings
-10/14/26 daf0c19025a3343961da16e292b609a2d9a57f5e 2.1 Added share score, players menu
-10/14/26 e59a2896198f2fdc04ce7df4f4e074f71626539d 2.2 Removed clear selection until over 21, moved share score and new game after beating a level
-10/14/26 0f84cb7671f8e3488bed394c77c155697a144291 3.0 Added seeds to every game, pulse on my copyright afrer beating a level, player number more subtle
-10/14/26 6346ee9f3d0e746cdfd0fa153738d23878ce1583 3.1 minor changes
-10/15/26 ac1c4bc11dc13a7951d284936fe215e283125cfe 4.0 added # of games played, countdown until next daily challenge, name change, seeds in history, daily seed lock, avg score on profile, hide hint button on daily, fixed going back on daily games
-10/15/26 a4980441b77ebb5b7bc6885c7ef7c6dd8aa4235e 4.1 added a how to play and no limit of card size
-10/16/26 cd1125c3e21a36425c2afdd2af1c57b3f3d9e706 5.0 Added a economy! Cases, money after each game, new skins, profile, name colors, and more!
-10/16/26 1434607a89dbb683e0ee1d63ee2d56254d6ec6b2 5.1 50% cheaper cases, made history seeds auto load, fixed daily leaderboard sync, blocked copy deck until they beat that round
-10/16/26 96e91b0a970a506cfbe5bcfad69603df7b0b545a 5.2 fixed seed to paste anything and be able to paste raw decks, bigger collection page
-10/16/26 18186b8920fa1d5e17c7996b14f21f71fd51bb8c 6.0 Added xp, login streaks, new achievements
-10/16/26 b16a95aa903387667a8242ca70295cd750d7fb12 6.1 Daily rewards
-10/16/26 dbf1f0d998c0e73b03ff34ff03511a944ea76219 6.2 Added Halloween case! LIMITED EDITION
-10/16/26 15000c58efbd2608cd393aedbfd6a12bc958c401 6.3 Fixed some colors not being centered, made rainbow color animated, moved wipe player data to settings
-10/16/26 49366f94ca7fba922d278cd93f60b7fbb8983c47 6.4 Fast case opening, show if you own an item is possible rewards
-10/16/26 bc7f1c7cbe414997c8a73ce13ef6266bcbd3e86a 6.5 Added daily challenges
-10/17/26 56f8bba48ae6c561ab039d591598263eec166951 6.6 Added case opening sound effects and moved close button everywhere
-10/17/26 42dfc58948a730c3fe31547f4061b9be86fa40ab 6.7 Added a announcement bar (can disable in settings)
-10/17/26 4667b440ebb48f46a93a6424770023f5f8c73309 6.8 Made all the cases 50% cheaper and doubled the amount payed from playing
-10/18/26 5d3fbeee684916e65428100a021d64d147e9727c 6.9 Added, progrees bar tracker for each case, show how many times you've gotten a specific item in a case, cant close the case opening animation screen
-10/18/26 ab32126a7beaa8773657cc4aa1b94e90abe89160 6.10 Added how to get coins over hover in collection page, toast notifications don't stack anymore
-10/19/26 80460c1f72efef82b3254f289f94a42dd17ce107 6.11 Fixed daily leaderboard to random change, toast notification when you finish a daily quest, claim all button on claim quests, fixed case opening animation working on mobile
-10/19/26 f25a1fff4a659e3facd687ebd84c98661709042f 6.12 Hide completed achievements, Notify players whenever they beat a previous best, bonus for being first in daily, weekly, and daily challenges, added lucky daily spin
-10/19/26 a2ec798d668a92a83ae43ab0124e25a7c5c8cb66 6.13 Moved the daily challenge just to the leaderboard, same with the timer, moved daily quests under history, moved lucky spin also under daily quests, lucky spin hides after no more and pulse if you have one
-10/20/26 4bab0ff1c875302483d13b86491d1e1c582a35e2 7.0 Two separate models for profiles, profile customization, banners, frames, badges, and decorations. fix being able to go back on previous daily challenge days, weekly countdown, fix random game to daily on leaderboard, blocks non cookie users from creating a account, bigger game cards, made a new game ending screen
-10/20/26 aed50bf4645d5bec2f5942bf5ffe3b5bbe92a133 7.0.1 Quick bug fixes, be able to view other player profiles(got broken) fix spacing and color format
-10/20/26 d65aede9a0febf260951dc87e5ebd70b41da5713 7.1 Change shop layout categories, merged profiles and customize, retired cases, spent counter
-10/20/26 9bc1c33c4219d219f8c260a4797eb6c360c9ba47 7.1.1 Small bug fix, be able to see other player profile cosmetics
-10/21/26 65c54c7835e438955ec0f2c9e1ec6668607d574c 7.2 Added a Thanksgiving Case (2 Cards, 3 colors, 3 profile, 2 profile frame, 1 profile background, 1 profile badge)
-10/21/26 3d65cb3fd278ff588e568fcf4b2f04e8a1423380 7.3 Added streaks, added verified account badge, add active player count
-10/22/26 7742e5da75c92e44f33bfa6cb12c22bc14d6bbe4 7.4 Added connection meter top right, made verify logo smaller and not show on leaderboard, show how much players have earned and spent, sound settings
-10/22/26 2c147d6a682e505e790a17230e6219f1e86e8744 7.5 Made a dropdown for sound settings, merged animations and card animations, fixed wiping player data, add a recovery code, coins should take old data now
-10/22/26 47be68f2801f0a5c1414750f5743c7d2c1e25272 7.6 Added a full on report system with a backend that I can go and take action on that user if I need
-10/23/26 ec08243fbd9b065da12fbe47d68c9d13a94b102b 7.7 Changed a lot of features with admin portal, verified accounts cant be wiped
-10/26/26 d6549ef1e7761c6ef0f1435fd32740e8ba3ae409 7.8 Added download and upload data, and revamped settings page`},
-{name:"Earnings Tracker",repo:"Earnings-tracker",data:`6/8/26 77995022f1a2b9161c9ff89d252b46d774e8ecdc 1.0
-6/8/26 79b7a4af560cab1606d2c6d784000af10675bc4e
-6/8/26 17aca28d6e2988f787e1b1d845def702199ace52
-6/9/26 0b58a02f118b7607ed21fe7e6a3fccd97c702f8d
-7/7/26 5bb5813ae446398ece529302d509ceaa462fb947
-9/10/26 ba9f35c0511ef76cfb2a512a1ec195a671bd2e07
-9/11/26 06d4b250374b8ff324b79e9ed416200fdd127215
-9/16/26 c8783c4d8bd5cbc92da96fef2d24b9d57381367c
-9/17/26 72634d6c44e05d96f1a9354e4813a2ab1edd233d
-10/26/26 b106eace79fe51853f0b9dba8833494bfb58f8dd`},
-{name:"Hidden Character Injector",repo:"Hidden-Character-Injector",data:`3/2/26 52550fec95e91e7cd407118f5889668509a285ef 1.0 First verison and preview of hidden character injector
-3/3/26 fdaf30a53e16340f60099323948a630aad4164cd 1.1 Changed how it looks | Added a how to
-3/5/26 254d41e8580bae6d8dc8b99a5209b7780f52a765 2.0 Changed the looks to how it look today big ui overhal
-3/6/26 cefe7b1974892ec7f78101cce2a0445489f1340d 2.1 Added a max amount of edits until an ad
-3/6/26 bb363fc4cf65c52d11793fa504b1205799c644fb 2.2 Made the edits to 3 to 10
-3/6/26 1f97f51aa28ee3026ad1a0469039d2cee7f65b33 2.3 Changed how the ad looks
-3/6/26 26ed5aaee47635ea733e7653a87315c1a2b06247 2.4 Add adblock detection modal
-3/16/26 aceff4b765f2a574e39e9f93a762d379440b8b88 2.5 Added the random button | Fixed footer
-3/16/26 de3f305e16daabb4e8e7c9a6262355555217a136 2.51 Removed comments from code
-3/17/26 66586e453f9d445f978acb55a1b675ce981970b3 2.6 Made a favicon.ico insted of just a emoji
-3/17/26 833048f606810f502fac0cc90f3303e890af1ff6 2.7 Changed links | add an anouncment
-3/18/26 6a0bc1e44460d678a72560373d33bd0e18c0e274 2.8 Added max button
-5/26/26 f66becaf175feef331074b7c599506f2450d224d 3.0 Changed how it looks slightly to fit the whole screen | Changed the preset settings and defult setting | Fixed footer | Added to vercel
-5/27/26 bdf32a6f0e4e33b45b8e34d13f2e62799ceab81b 3.1 Added custom presets | added custom notifcations | Fixed bug with max button | obsucated js`},
-{name:"Multi Stream",repo:"Multi-Stream-Viewer",data:`4/26/25 eb1bacfe8c5ca694db4138797ed0b1c3b21ca799 1.0 main first update
-4/26/25 5879ddd0d0ed2cb9f7d6d1c59b0ae4c5b98758d4 2.0 add theator mode
-4/26/25 4c5bb29e1b1f679e9fa2c823b38583824c8d950a 2.1 fixed a bug having it say youtube stream
-4/26/25 7b2cd659a1c3e1ee51be03fe40a3dddb6b828994 2.2 Small bug fixes (fixed the streams not loading and some minor bugs)
-4/26/25 0d53600ad5515265500873fd2e1be0c81adc9aee 2.3 Small bug fixes (fixed the 4 streams button being funny)
-4/26/25 cb5447e671a5bdb6f6e9cd3d30c915d6cd04ad4a 2.4 small bug fixes and small update that later got removed
-4/26/25 3bb08c7edfa501ba1b0b1da2fa304f00890c3c87 2.5 small bug fixes
-4/27/25 c40c2fe5968f825fa1a3e29e4b7f49edee2be4bb 2.6 small bug fixes
-4/27/25 518a58d31854788ddc1bcc5e3b63b8bac3d3b64a 2.7 small bug fixes
-4/29/25 f813b01337b8df0588e730c17609ac70620ab2a4 3.0 added 24/7 channels list
-4/29/25 c59cca2565d7be297309c6c818779403c60b8613 3.1 small bug fixes
-4/29/25 b3402671951c8f0acd70f505160c487119191321 3.2 add poker to channels list
-5/2/25 7dba9f0f7ae86055cbcb9b1b0de61f3e80b1fba3 3.3 small bug fixes
-5/2/25 f8b24e1ad9923588776ad03e62c72c0b5ad21a94 3.4 small bug fixes
-5/2/25 3b11452a32f5b31d4e41e3ec88731aff8e4fc1c4 3.5 small bug fixes
-6/12/25 8f3b5769944587b47390c479d4fd1853082ff766 3.6 fixed golf not working on the third stream
-6/13/25 a2e5b54e3b5a2f236aae21abddf74f8042a713a0 4.0 added a refresh button under the streams
-6/13/25 ac896643c360f1a3d9ac0fe36444933b91ba69b9 4.1 small bug fixes
-6/13/25 d8b58dc2c63a0c65cd1c20d03b88601d9eede0dd 4.2 added new channels including family guy and changed poker stream
-6/13/25 718bed970992a8c4ead89464752fae2858e8f6f4 4.3 made the exit theater button more transparent
-9/2/25 c49a5c33925d24af12c6f641aa7b8d1f5b23583a 4.4 Fixed the gap in the middle of streams in theater mode
-10/11/25 29677f4dd4652e01f40c07b6eedb40c9902447bd 5.0 Added a Twitch dropdown menu
-10/11/25 75570974b7108c647c0a564a4eecd71a7893b6a4 5.01 Fixed twtich streams not loading
-10/11/25 d151a4a3a8b68066ac36f1dc1d37a6da4efd9842 5.1 Added a announcement banner
-10/11/25 314491e456d1112774aff5d2ed8d7d1ab9d232e2 5.2 Moved the buttons at the top to align and fixed the stream gap in theater mode.
-10/18/25 3e78748eee780c7f4405cbc4287d84af9ad3d1e9 6.0 Added a favorites dropdown and a history dropdown that will save to your clients cookies. Added shortcuts (Shift + ? to open the menu)
-10/19/25 4f1a2a73490671110949ec1907f3b8e6fb91a098 6.1 Changed the twitch dropdown to a clean popup. I will change it in the feature to show the top 10 streams | Added coloring in 24/7 streams to show if the streams are active or not. | WIll fix history dropdown and twitch button postions soon. Just wanted to send this update out.
-11/9/25 114c93a0ed7db76ca28fb7747c6e9ce72a83d769 6.2 test, later removed
-5/12/26 1532e2c9f8c0516f3db6b8de8b9480ba0fca52a2 7.0 Final Major Update | Removed the Twitch feature | Removed the User count | Fixed stream gap in theater (finally) | Added a refresh all button | Added a conformation for refresh and reset all streams | Made the site fit a 1536 x 695 browser size (will make it adapt later, this is just my size) | Made the dropdowns better looking and physics | Made the load stream better (Might change a little in the future) | Add a streams button to the right of github, will link to a pirated sports site and others soon
-5/12/25 576aa7fed0123ab5b02dbb3f14aa6a14621f421c 7.1 Minor changes | Created a thing to show the users the shortcuts | Added symbols all the buttons that were missing them | Made the load stream box bigger | Made the streams dropdown in the top left show streams | Made the announcment bar dissapear after a couple of secs
-5/29/26 267966cb2134c02b88ca769ec3c0bb7c486c4b76 7.2 Obfuscated javascript
-6/2/26 0cf58cff1479830e8d673d033de0bb0b28605602 7.3 Added a copyright bottom right | Add links to the streams dropdown | Made all the 24/7 streams red and add a notification for it | Made the exit button for the announcement bigger | Slightly changed the history and favorites dropdowns`}
+{name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",file:"blackjacksolitaire.txt"},
+{name:"Earnings Tracker",repo:"Earnings-tracker",file:"earningstracker.txt"},
+{name:"Hidden Character Injector",repo:"Hidden-Character-Injector",file:"hiddenupdate.txt"},
+{name:"Multi Stream",repo:"Multi-Stream-Viewer",file:"updatelist.txt"}
 ];
-const base="https://github.com/VenomousRhyme41/";
 const tabs=document.getElementById("tabs");
 const list=document.getElementById("list");
 const repo=document.getElementById("repo");
+const cache={};
+let cur=0;
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
 function parse(text){
 return text.split("\n").map(l=>l.trim()).filter(Boolean).map(l=>{
 const m=l.match(/^(\S+)\s+([0-9a-f]{40})\s*(.*)$/);
+if(!m)return null;
 const v=m[3].match(/^(\d+(?:\.\d+)*)\s*(.*)$/);
 return{date:m[1],hash:m[2],ver:v?v[1]:"",msg:v?v[2]:m[3]};
-}).reverse();
+}).filter(Boolean).reverse();
 }
-function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
-function show(i){
+function load(i){
 const s=sites[i];
-[...tabs.children].forEach((b,j)=>b.classList.toggle("on",i===j));
-repo.innerHTML='<a href="'+base+s.repo+'">'+base+s.repo+'</a>';
-list.innerHTML=parse(s.data).map(e=>'<div class="row"><span>'+e.date+'</span><span><a href="'+base+s.repo+'/commit/'+e.hash+'"><code>'+e.hash.slice(0,7)+'</code></a></span><span>'+esc(e.ver)+'</span><span>'+esc(e.msg)+'</span></div>').join("");
-location.hash=s.repo;
+if(!cache[i]){
+cache[i]=fetch("/data/"+s.file,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(parse).catch(e=>{delete cache[i];throw e});
+}
+return cache[i];
+}
+function render(i,rows){
+const s=sites[i];
+list.innerHTML=rows.length?rows.map(e=>'<div class="row"><span>'+esc(e.date)+'</span><span><a href="'+REPO_BASE+s.repo+'/commit/'+e.hash+'" target="_blank" rel="noopener"><code>'+e.hash.slice(0,7)+'</code></a></span><span>'+esc(e.ver)+'</span><span>'+esc(e.msg)+'</span></div>').join(""):'<div class="msg">No updates yet.</div>';
+list.scrollTop=0;
+}
+async function show(i){
+cur=i;
+const s=sites[i];
+[...tabs.querySelectorAll("button")].forEach((b,j)=>b.classList.toggle("on",i===j));
+repo.innerHTML='<a href="'+REPO_BASE+s.repo+'" target="_blank" rel="noopener">'+REPO_BASE+s.repo+'</a>';
+history.replaceState(null,"","#"+s.repo);
+list.innerHTML='<div class="msg">Loading...</div>';
+try{
+const rows=await load(i);
+if(cur===i)render(i,rows);
+}catch(e){
+if(cur===i)list.innerHTML='<div class="msg">Could not load '+esc(s.file)+'.</div>';
+}
 }
 sites.forEach((s,i)=>{
 const b=document.createElement("button");
@@ -153,8 +94,22 @@ b.textContent=s.name;
 b.onclick=()=>show(i);
 tabs.appendChild(b);
 });
+document.addEventListener("keydown",e=>{
+if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+if(e.key!=="ArrowLeft"&&e.key!=="ArrowRight")return;
+e.preventDefault();
+const d=e.key==="ArrowRight"?1:-1;
+show((cur+d+sites.length)%sites.length);
+});
+document.addEventListener("copy",e=>{
+const n=getSelection().anchorNode,el=n&&(n.nodeType===1?n:n.parentElement);
+if(!(el&&el.closest&&el.closest(".row")))e.preventDefault();
+});
+document.addEventListener("cut",e=>e.preventDefault());
+document.addEventListener("dragstart",e=>e.preventDefault());
 const start=sites.findIndex(s=>s.repo===location.hash.slice(1));
 show(start<0?0:start);
+sites.forEach((s,i)=>load(i).catch(()=>{}));
 </script>
 </body>
 </html>
