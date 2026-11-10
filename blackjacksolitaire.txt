@@ -47,3 +47,4 @@
 11/3/26  77823b5931d834bead0180a919e00c5e6f633202 7.9 Added a custom favicon
 11/6/26  99161d2f0894c9578e6706a0cbf591ac310db7ca 7.9.1 Changed copyright to right link
 11/9/26 db3c37f82c3c002fa1947c19183d86be4c03c22b 7.10 Added a Veterans day case, Moved Halloween case to Retired cases and removed the placeholder, Click on the day and it goes todays date, Cant report verifed people, correct copyright link, Remove the text Open cases to win card skins, name colors and avatars, Captcha for creating a new account test
+11/9/26 c699ee75db70b769b29acf57af6c661f2733ba2c 7.10.1 Fixed captcha not loading
