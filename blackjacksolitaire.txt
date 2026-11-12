@@ -48,3 +48,4 @@
 11/6/26  99161d2f0894c9578e6706a0cbf591ac310db7ca 7.9.1 Changed copyright to right link
 11/9/26  db3c37f82c3c002fa1947c19183d86be4c03c22b 7.10 Added a Veterans day case, Moved Halloween case to Retired cases and removed the placeholder, Click on the day and it goes todays date, Cant report verifed people, correct copyright link, Remove the text Open cases to win card skins, name colors and avatars, Captcha for creating a new account test
 11/9/26  c699ee75db70b769b29acf57af6c661f2733ba2c 7.10.1 Fixed captcha not loading, added terms and privacy and 404 pages
+11/11/26 40b7f3f622c733fe6cd94cf7072faa70c069a510 7.11 Added old daily challenges up to 11/11, fixed back button in settings height, games played today, upcoming cases, christmas and new years for now, fixed halloween countdown
