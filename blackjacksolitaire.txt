@@ -51,3 +51,4 @@
 11/11/26 40b7f3f622c733fe6cd94cf7072faa70c069a510 7.11 Added old daily challenges up to 11/11, fixed back button in settings height, games played today, upcoming cases, christmas and new years for now, fixed halloween countdown
 11/11/26 f08106719d3f0071327af53e3c92d996ac00b4d6 7.12 Added a gamble case (90% you get nothing), added a dark fantasy limited edition case
 11/13/26 1225b5d0da59a3dc0b84e7870bcf2532f4089968 7.13 Fixed daily spin model not going crazy, filter by case in inventory, retired veterans case, sql for gamble and dark fantasy case 
+11/14/26 f70ceea5f3c11edf6b1ce0c13a598739dbdfc790 7.14 Fixed gamble open button, fixed cards not showing preview on spin on gamble case, changed emojis to real icons, fixed animaition for all cards skins to not reset on click
