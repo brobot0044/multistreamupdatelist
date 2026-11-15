@@ -52,3 +52,4 @@
 11/11/26 f08106719d3f0071327af53e3c92d996ac00b4d6 7.12 Added a gamble case (90% you get nothing), added a dark fantasy limited edition case
 11/13/26 1225b5d0da59a3dc0b84e7870bcf2532f4089968 7.13 Fixed daily spin model not going crazy, filter by case in inventory, retired veterans case, sql for gamble and dark fantasy case 
 11/14/26 f70ceea5f3c11edf6b1ce0c13a598739dbdfc790 7.14 Fixed gamble open button, fixed cards not showing preview on spin on gamble case, changed emojis to real icons, fixed animaition for all cards skins to not reset on click
+11/15/26 e99c8d1d936cde63a96a421b83938815b549331b 7.15 Added Ratatouille case
