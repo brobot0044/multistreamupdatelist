@@ -1,7 +1,10 @@
 11/9/26  a7f670608801aeee770b2b6c28fd7b36780d322a 1.0 First push of Boardly
 11/9/26  74f04bb743b91db41c84d572b5f3aad850021515 1.1 Board website links, website favicons, board search bar, board filters (all boards, with website, has cards, empty), expanded board sorting options (newest created, oldest first, name A–Z, name Z–A, most cards, fewest cards), persisted view settings
 11/9/26  dc9d94c1f87b40888a99e00221f9b1fb754d1213 1.2 Board categorization, board tags (#), board archiving/restoring, cookie consent & session/local storage prompt banner, keyboard navigation for board tiles (arrow keys, Enter to open, A to archive), fallback favicon sources, copy card title and description together
+
 11/9/26  57afa98db7508a97efe87df3b69b31b4b31ee40d 2.0 GitHub repository links, custom board colors, card priority levels (Low, Medium, High), card due dates and overdue tracking/filtering, board locking and unlocking, board password protection, board favoriting and dedicated favorites section, cross-board card moving, custom board icons with robust favicon fallback handling, and expanded keyboard shortcuts (F for favorite, L for lock, M for move).
 11/9/26  5c07dc9420a0b7a123f8b9ad044d0608655460cc 2.1 Wide responsive modal layout, redesigned board and settings form layouts with grouped two-column fields, and direct move-to-board action button inside card edit modals.
+
 11/10/26 83ce04afc4be29044f0f22ab3025ae1b1f57fd63 3.0 Card checklists, card file and image attachments, undo and redo history support, global multi-board card search, board printing, Trello board import support, individual board downloads, offline status indicator, automatic local change save status notifications, due date reminders with browser notifications, and mobile swipe column navigation between board views.
 11/12/26 4e393029182fa3f6062112456028c81032d24564 3.1 Added privacy and terms buttons, new settings layout, new icon for other boards, defult icon, fixed github and website links overlapping
+11/17/26 7a4ab3ca2d9e3751c310c8dfb2cd1a2a4ae49bf2 3.2 Revamp settings dropdown, paste images for attachments, sounds. upcoming features link in settings
