@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,8 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Update Lists</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Crect x='7' y='9' width='18' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='7' y='14.5' width='18' height='3' rx='1.5' fill='%23fff'/%3E%3Crect x='7' y='20' width='11' height='3' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<script>
+(function(){
+var t=null;
+try{t=localStorage.getItem("theme")}catch(e){}
+document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");
+})();
+</script>
 <style>
 :root{color-scheme:dark;--bg:#000;--fg:#eee;--mute:#888;--line:#222;--link:#7ab4ff;--accent:#ffb067;--on-accent:#000;--panel:#0a0a0a}
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--fg:#111;--mute:#666;--line:#ddd;--link:#0b5fd6;--accent:#c25a00;--on-accent:#fff;--panel:#fafafa}
 *{box-sizing:border-box}
 html,body{height:100%}
 body{margin:0;padding:24px 16px 32px;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -23,8 +30,11 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a{color:var(--link)}
 .repo{margin:0 0 12px}
 #list{flex:1;min-height:0;overflow-y:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 14px;scrollbar-width:thin;scrollbar-color:var(--accent) transparent}
+.sec{border-top:1px solid var(--line);padding-top:6px}
+.sec:first-child{border-top:none;padding-top:0}
+.sec h2{font-size:14px;margin:8px 0 0;color:var(--accent);font-weight:600;letter-spacing:.02em}
 .row{display:grid;grid-template-columns:80px 90px 50px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
-.row:first-child{border-top:none}
+.body>.row:first-child{border-top:none}
 .row span:first-child,.row span:nth-child(3){color:var(--mute)}
 code{font-size:13px}
 .msg{color:var(--mute);padding:14px 0}
@@ -44,12 +54,19 @@ code{font-size:13px}
 
 <script>
 const REPO_BASE="https://github.com/VenomousRhyme41/";
+const HOST="https://updatelist.vercel.app/";
 
 const sites=[
-{name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",url:"https://updatelist.vercel.app/blackjacksolitaire.txt"},
-{name:"Earnings Tracker",repo:"Earnings-tracker",url:"https://updatelist.vercel.app/earningstracker.txt"},
-{name:"Hidden Character Injector",repo:"Hidden-Character-Injector",url:"https://updatelist.vercel.app/hiddenupdate.txt"},
-{name:"Multi Stream",repo:"Multi-Stream-Viewer",url:"https://updatelist.vercel.app/updatelist.txt"}
+{name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",files:[{url:HOST+"blackjacksolitaire.txt"}]},
+{name:"Boardly",repo:"Boardly",files:[{url:HOST+"boardly.txt"}]},
+{name:"Earnings Tracker",repo:"Earnings-tracker",files:[
+{label:"Earning Tracker",url:HOST+"earning-tracker.txt"},
+{label:"Spending Tracker",url:HOST+"spendtrack.txt"},
+{label:"Bet Tracker",url:HOST+"bet-tracker.txt"},
+{label:"Lottery Tracker",url:HOST+"lotto.txt"}
+]},
+{name:"Hidden Character Injector",repo:"Hidden-Character-Injector",files:[{url:HOST+"hiddenupdate.txt"}]},
+{name:"Multi Stream",repo:"Multi-Stream-Viewer",files:[{url:HOST+"updatelist.txt"}]}
 ];
 
 const tabs=document.getElementById("tabs");
@@ -70,29 +87,24 @@ return{date:m[1],hash:m[2],ver:m[3],msg:m[4]};
 }).filter(Boolean).reverse();
 }
 
-function load(i){
-if(!cache[i]){
-const s=sites[i];
-const url=s.url||("/"+s.file);
-
-cache[i]=fetch(url,{cache:"no-cache"})
+function load(url){
+if(!cache[url]){
+cache[url]=fetch(url,{cache:"no-cache"})
 .then(r=>{
 if(!r.ok)throw new Error(r.status);
 return r.text();
 })
 .then(parse)
 .catch(e=>{
-delete cache[i];
+delete cache[url];
 throw e;
 });
 }
-return cache[i];
+return cache[url];
 }
 
-function render(i,rows){
-const s=sites[i];
-
-list.innerHTML=rows.length?rows.map(e=>
+function rowsHtml(s,rows){
+return rows.length?rows.map(e=>
 '<div class="row">'+
 '<span>'+esc(e.date)+'</span>'+
 '<span><a href="'+REPO_BASE+s.repo+'/commit/'+encodeURIComponent(e.hash)+'" target="_blank" rel="noopener"><code>'+esc(e.hash.slice(0,7))+'</code></a></span>'+
@@ -100,11 +112,16 @@ list.innerHTML=rows.length?rows.map(e=>
 '<span>'+esc(e.msg)+'</span>'+
 '</div>'
 ).join(""):'<div class="msg">No updates yet.</div>';
-
-list.scrollTop=0;
 }
 
-async function show(i){
+function sectionHtml(f,k){
+return '<section class="sec" id="sec'+k+'">'+
+(f.label?'<h2>'+esc(f.label)+'</h2>':'')+
+'<div class="body"><div class="msg">Loading...</div></div>'+
+'</section>';
+}
+
+function show(i){
 cur=i;
 const s=sites[i];
 
@@ -112,14 +129,20 @@ const s=sites[i];
 
 repo.innerHTML='<a href="'+REPO_BASE+s.repo+'" target="_blank" rel="noopener">'+REPO_BASE+s.repo+'</a>';
 
-list.innerHTML='<div class="msg">Loading...</div>';
+list.innerHTML=s.files.map(sectionHtml).join("");
+list.scrollTop=0;
 
-try{
-const rows=await load(i);
-if(cur===i)render(i,rows);
-}catch(e){
-if(cur===i)list.innerHTML='<div class="msg">Could not load updates. Check the text file URL.</div>';
-}
+s.files.forEach((f,k)=>{
+load(f.url).then(rows=>{
+if(cur!==i)return;
+const el=document.querySelector("#sec"+k+" .body");
+if(el)el.innerHTML=rowsHtml(s,rows);
+}).catch(()=>{
+if(cur!==i)return;
+const el=document.querySelector("#sec"+k+" .body");
+if(el)el.innerHTML='<div class="msg">Could not load updates. Check the text file URL.</div>';
+});
+});
 }
 
 sites.forEach((s,i)=>{
@@ -131,6 +154,13 @@ tabs.appendChild(b);
 
 document.addEventListener("keydown",e=>{
 if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+if(e.key==="t"||e.key==="T"){
+e.preventDefault();
+const next=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";
+document.documentElement.setAttribute("data-theme",next);
+try{localStorage.setItem("theme",next)}catch(err){}
+return;
+}
 if(e.key!=="ArrowLeft"&&e.key!=="ArrowRight")return;
 e.preventDefault();
 const d=e.key==="ArrowRight"?1:-1;
@@ -149,7 +179,7 @@ document.addEventListener("dragstart",e=>e.preventDefault());
 const start=sites.findIndex(s=>s.repo===location.hash.slice(1));
 show(start<0?0:start);
 
-sites.forEach((s,i)=>load(i).catch(()=>{}));
+sites.forEach(s=>s.files.forEach(f=>load(f.url).catch(()=>{})));
 </script>
 </body>
 </html>
