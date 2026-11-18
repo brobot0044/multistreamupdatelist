@@ -1,0 +1,22 @@
+6/8/26   77995022f1a2b9161c9ff89d252b46d774e8ecdc 0.0 First push of Earning Tracker
+6/8/26   79b7a4af560cab1606d2c6d784000af10675bc4e 0.0 Added calendar card widget, edit mode for table rows with save all capability, pre-load dark mode script to prevent flashing, monthly calendar view with hours badges and navigation, and restructured layout with side-by-side input and table section.
+6/8/26   17aca28d6e2988f787e1b1d845def702199ace52 0.0 Moved Tithing Owed and Tithing Paid into the stats column, reorganized the top area into a two-column layout with the stats on the left and the calendar card on the right, and placed the input section into a left column alongside the main table section for a more compact interface.
+6/9/26   0b58a02f118b7607ed21fe7e6a3fccd97c702f8d 0.0 Reorganized the top layout into three distinct columns (stats-group, tithe-group, and calendar-card), moved the pay tithing button inside the tithing card as a full-width button below the value, moved the shift logging form from a side column into an inline horizontal bar directly above the table, and shortened the calendar days and navigation elements for a more compact view.
+7/9/26   5bb5813ae446398ece529302d509ceaa462fb947 0.0 Added weekly progress goal card with editable target hours, live shift tracking timer with real-pay estimation and live toggle buttons, break minutes and shift notes fields, filterable tabs for All Time/This Week/This Month, instant search input, CSV data export, and dynamic achievement milestone badges.
+9/10/26  ba9f35c0511ef76cfb2a512a1ec195a671bd2e07 0.0 Replaced the header with a clean title and redesigned KPI cards, action buttons, and inputs to follow a refined modern dashboard structure, added tabbed navigation for switching between My Shifts, Calendar, and Coworkers, implemented a Coworker management system with dedicated logging, tracking, and separation from personal shift history, and included comprehensive modals for Pay Settings, Backup Data download/upload, and an interactive Tithing Log.
+9/11/26  06d4b250374b8ff324b79e9ed416200fdd127215 0.0 Implemented a dedicated Paychecks tab with paycheck logging, auto-calculated tax/deductions, period filtering, and shift-to-paycheck earnings comparison, enhanced the calendar view with a monthly summary banner, color-coded shift intensity indicators, and interactive day detail modals, added an interactive Tithing Payment system supporting split payments, linked check history, and detailed coverage tracking, and included a printable monthly earnings report generator alongside quick data backup and undo-delete toast notifications.
+9/16/26  c8783c4d8bd5cbc92da96fef2d24b9d57381367c 0.0 Added the favicon link (`favicon.png`) to the document head.
+9/17/26  72634d6c44e05d96f1a9354e4813a2ab1edd233d 0.0
+10/26/26 b106eace79fe51853f0b9dba8833494bfb58f8dd 0.0
+10/27/26 b421b0c5d72a5414d0f1f60c7afd689a8b69fea4 0.0
+11/3/26  a4bcf94a5fefed5f5f7988434e67929fb739e3e4 0.0
+11/6/26  6baf73c119e70d2cbef536e46a7649bda0c4fbc9 0.0
+11/6/26  3d17a4151536bdd38691ddda6d4dd302b3930784 0.0
+11/13/26 d6d524a4f52d88410b710508de852a228d61cd04 0.0
+11/13/26 344256943b7c8fb7bb609a2479352b2e7e6fa408 0.0
+11/13/26 67eb907d248b87cbc7c3da3a713aef58e61a8f0f 0.0
+11/13/26 4eac2248641b0e5757064b18c6796b35adc1db36 0.0
+11/13/26 0694a38cd5254bb1be09029a205427ecbce72952 0.0
+11/16/26 44b73fc642ae8f6e4c37fd73d5fef38ab3775e0f 0.0
+11/17/26 058df37e96f471483a6c3f746fc1228b328c4bd5 0.0 fix theme cross plat
+11/18/26 b516cb6058929d7efa44d57f72a3054a02e288c3 0.0 Added update number in settings, toggle coworkers page, remove subtitles, pay raise model removed, new lotto favicon, use up and down arrows to cycle thru left side pages
