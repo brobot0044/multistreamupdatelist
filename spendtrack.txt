@@ -1,5 +1,6 @@
 11/4/26  5bd7f2c30a9087a11b5f8dde857b68c023ec6a9a 1.0 First push of spending tracker
 11/4/26  fd61151e063c49358b24cba7bba027e74f1caf59 1.1 Added money made and net cash flow cards, income tracking, paused transactions with bulk actions, category count types, a settings modal with JSON backup and restore plus privacy and terms modals, expanded merchant matching and cleaner merchant names, and CSV status export plus broken debit cleanup.
+
 11/5/26  436fedbacaa91f9bcd4380a1bd3c93d7bddbd4c3 2.0 Added Insights page, Goals page with savings goals, emergency fund, and monthly budgets, Settings page, period picker modal, recurring bills calendar and 30-day/yearly totals, min and max amount filters and selected total on transactions, rules inside the category modal, sorted categories, and text selection and copy protection.
 11/5/26  b212da0c02bfd0d8174621eeee59e5e997bd1d7a 2.1 Added text selection on data elements, copy protection outside allowed elements, click-to-edit guard when text is selected, hidden auto-detected recurring items list, start-date filtering on recurring calendar occurrences, and editing and deleting for recurring expenses.
 11/5/26  2b9edf0c9782ab93aebd2aca38b606b94bd4a1b5 2.2 Added 32 new category icons.
