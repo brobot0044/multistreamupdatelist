@@ -16,8 +16,8 @@
 11/13/26 d6d524a4f52d88410b710508de852a228d61cd04 0.0 Replaced cookie storage with Supabase authentication and cloud persistence, switched dark mode storage to localStorage, and added legacy cookie migration with debounced saves.
 11/13/26 344256943b7c8fb7bb609a2479352b2e7e6fa408 0.0 Redesigned Settings into an accordion modal with Light/Dark theme buttons, added TOTP 2FA setup and management, and removed the inline Privacy Policy and Terms of Use modals in favor of external links.
 11/13/26 67eb907d248b87cbc7c3da3a713aef58e61a8f0f 0.0 Added a Minor Layout Rule Adjustment, Settings Modal Close Button
-11/13/26 4eac2248641b0e5757064b18c6796b35adc1db36 0.0
-11/13/26 0694a38cd5254bb1be09029a205427ecbce72952 0.0
-11/16/26 44b73fc642ae8f6e4c37fd73d5fef38ab3775e0f 0.0
-11/17/26 058df37e96f471483a6c3f746fc1228b328c4bd5 0.0 fix theme cross plat
+11/13/26 4eac2248641b0e5757064b18c6796b35adc1db36 0.0 Added text selection on table cells, stats, and rows, removed copy blocking, and added a coworker edit modal with custom hourly pay rates.
+11/13/26 0694a38cd5254bb1be09029a205427ecbce72952 0.0 Added pay raises with effective dates and rate history, added a month picker modal for printing reports with page breaks and monthly summaries, and updated shift, coworker, and calendar pay calculations to use effective pay rates by date.
+11/16/26 44b73fc642ae8f6e4c37fd73d5fef38ab3775e0f 0.0 Prioritized localStorage darkMode over saved settings darkMode when loading data.
+11/17/26 058df37e96f471483a6c3f746fc1228b328c4bd5 0.0 Fixed theme cross plat
 11/18/26 b516cb6058929d7efa44d57f72a3054a02e288c3 0.0 Added update number in settings, toggle coworkers page, remove subtitles, pay raise model removed, new lotto favicon, use up and down arrows to cycle thru left side pages
