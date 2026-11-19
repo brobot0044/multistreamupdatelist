@@ -10,9 +10,9 @@
 
 10/26/26 b106eace79fe51853f0b9dba8833494bfb58f8dd 0.0 Replaced the top-tabbed layout and warm orange theme with a responsive sidebar navigation shell and emerald accent palette (defaulting to dark mode), moved shift, paycheck, and coworker logging into dedicated modals with per-shift editing, merged the Calendar view into the Shifts section, and added an Overview dashboard with current pay period estimates plus a dedicated Money view for tithing and payment history.
 10/27/26 b421b0c5d72a5414d0f1f60c7afd689a8b69fea4 0.0 Adds pay period history stepping, a live hours preview and Month or Pay period filters on Shifts, an Estimated vs. actual comparison grid on Pay, a tithing progress bar and payment status pills on Money, and bottom-sheet mobile modals with accessibility attributes and keyboard shortcuts.
-11/3/26  a4bcf94a5fefed5f5f7988434e67929fb739e3e4 0.0 Add favicon
+11/3/26  a4bcf94a5fefed5f5f7988434e67929fb739e3e4 0.0 Added favicon
 11/6/26  6baf73c119e70d2cbef536e46a7649bda0c4fbc9 0.0 Renamed Pay and Money navigation tabs to Paychecks and Tithing, added an Other Tools sidebar section linking to Spending Tracker, Bet Tracker, and Lottery Tracker, added a Calendar button and `C` keyboard shortcut on the Shifts page, and adjusted Overview, Paychecks, and Tithing layouts to fit desktop viewports with a fixed GitHub copyright link.
-11/6/26  3d17a4151536bdd38691ddda6d4dd302b3930784 0.0 which added payday rules, tithing edits, coworker filters and rows, calendar arrows, online status, and privacy and terms popups.
+11/6/26  3d17a4151536bdd38691ddda6d4dd302b3930784 0.0 Added payday rules, tithing edits, coworker filters and rows, calendar arrows, online status, and privacy and terms popups.
 11/13/26 d6d524a4f52d88410b710508de852a228d61cd04 0.0
 11/13/26 344256943b7c8fb7bb609a2479352b2e7e6fa408 0.0
 11/13/26 67eb907d248b87cbc7c3da3a713aef58e61a8f0f 0.0
