@@ -1,10 +1,10 @@
-11/4/26  5bd7f2c30a9087a11b5f8dde857b68c023ec6a9a 0.0
-11/4/26  fd61151e063c49358b24cba7bba027e74f1caf59 0.0
-11/5/26  436fedbacaa91f9bcd4380a1bd3c93d7bddbd4c3 0.0
-11/5/26  b212da0c02bfd0d8174621eeee59e5e997bd1d7a 0.0
-11/5/26  2b9edf0c9782ab93aebd2aca38b606b94bd4a1b5 0.0
-11/6/26  7ae7ba70406dbe70679a7e9283a6fa09c789d5f4 0.0
-11/9/26  79cf86b85f8f09d4dc512435bf22d3f2195022bd 0.0
-11/13/26 b832f17aaf54224f48f6fa87e9f9a92867143671 0.0
-11/13/26 3ab7942995ab9a23b543969cd6cbd123a2899de5 0.0
-11/13/26 09c5441d0d6e601168938ba901fddbd95cd52df0 0.0
+11/4/26  5bd7f2c30a9087a11b5f8dde857b68c023ec6a9a 0.0 First push of spending tracker
+11/4/26  fd61151e063c49358b24cba7bba027e74f1caf59 0.0 Added money made and net cash flow cards, income tracking, paused transactions with bulk actions, category count types, a settings modal with JSON backup and restore plus privacy and terms modals, expanded merchant matching and cleaner merchant names, and CSV status export plus broken debit cleanup.
+11/5/26  436fedbacaa91f9bcd4380a1bd3c93d7bddbd4c3 0.0 Added Insights page, Goals page with savings goals, emergency fund, and monthly budgets, Settings page, period picker modal, recurring bills calendar and 30-day/yearly totals, min and max amount filters and selected total on transactions, rules inside the category modal, sorted categories, and text selection and copy protection.
+11/5/26  b212da0c02bfd0d8174621eeee59e5e997bd1d7a 0.0 Added text selection on data elements, copy protection outside allowed elements, click-to-edit guard when text is selected, hidden auto-detected recurring items list, start-date filtering on recurring calendar occurrences, and editing and deleting for recurring expenses.
+11/5/26  2b9edf0c9782ab93aebd2aca38b606b94bd4a1b5 0.0 Added 32 new category icons.
+11/6/26  7ae7ba70406dbe70679a7e9283a6fa09c789d5f4 0.0 Added an Other Tools sidebar section with links to Earning Tracker, Bet Tracker, and Lottery Tracker, added custom colors and color dots for recurring expenses and calendar items with first-charge indicators, and added monthly contributions, auto-add monthly savings, and quick-add buttons to savings goals.
+11/9/26  79cf86b85f8f09d4dc512435bf22d3f2195022bd 0.0 Added side-tools spacing and title border tweaks, added a link to Lottery Tracker, added recurring item color dots and color pickers with first-charge badges, and added goal monthly contributions, quick-add buttons, and auto-monthly goal additions.
+11/13/26 b832f17aaf54224f48f6fa87e9f9a92867143671 0.0 Added Supabase script and client initialization, added auth-pending style to hide body until checked, added session and MFA level check redirecting to login, added sign-out listener, and removed the inline dark mode check in the head.
+11/13/26 3ab7942995ab9a23b543969cd6cbd123a2899de5 0.0 Added Supabase app_data cloud sync and saving, added an Investments page and tracker, moved Categories into a toggle inside Transactions, turned Settings into an accordion modal with account info, 2FA management, sign out, and theme sync, and added a clickable brand logo to go to Dashboard.
+11/13/26 09c5441d0d6e601168938ba901fddbd95cd52df0 0.0 Added 2FA status and light/dark segmented theme buttons in settings, and added pagination and a side-by-side allocation and holdings layout on the investments page.
