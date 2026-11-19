@@ -44,14 +44,22 @@ a{color:var(--link)}
 .sec{border-top:1px solid var(--line);padding-top:6px}
 .sec:first-child{border-top:none;padding-top:0}
 .sec h2{font-size:14px;margin:8px 0 0;color:var(--accent);font-weight:600;letter-spacing:.02em}
-.row{display:grid;grid-template-columns:100px 128px 56px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:100px 96px 56px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
 .body>.row:first-child{border-top:none}
 .row>span:first-child,.row>span:nth-child(3){color:var(--mute)}
-.hc{display:flex;align-items:center;gap:6px}
-.cp{padding:0 6px;font-size:11px;line-height:18px;min-width:50px;justify-content:center;color:var(--mute)}
+.row>span[data-tip]{cursor:default}
+.hc{display:flex;align-items:center;gap:4px}
+.cp{padding:0;width:22px;height:22px;border:none;border-radius:5px;justify-content:center;gap:0;color:var(--mute);opacity:.4;transition:opacity .12s,color .12s,background .12s}
+.cp svg{display:block;pointer-events:none}
+.row:hover .cp,.cp:focus-visible{opacity:1}
+.cp:hover{color:var(--accent);background:var(--line)}
+.cp.ok{color:var(--accent);opacity:1}
+@media(hover:none){.cp{opacity:.8}}
 .tg{color:var(--accent);font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:6px;white-space:nowrap}
 code{font-size:13px}
 .msg{color:var(--mute);padding:14px 0}
+#tip{position:fixed;left:0;top:0;z-index:1002;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12px;line-height:1.3;padding:4px 8px;border-radius:5px;white-space:nowrap;opacity:0;transform:translateY(2px);transition:opacity .08s,transform .08s}
+#tip.on{opacity:1;transform:none}
 #copyright{position:fixed;bottom:8px;right:14px;font-size:11px;color:var(--mute);z-index:1001;text-decoration:none}
 #copyright:hover{color:var(--fg)}
 @media(max-width:600px){.row{grid-template-columns:1fr 1fr}.row>span:last-child{grid-column:1/-1}}
@@ -71,11 +79,17 @@ code{font-size:13px}
 <div id="list"></div>
 </main>
 <a id="copyright" href="https://github.com/brobot0044" target="_blank" rel="noopener">&copy; brobot0044</a>
+<div id="tip"></div>
 
 <script>
 const REPO_BASE="https://github.com/VenomousRhyme41/";
 const HOST="https://updatelist.vercel.app/";
 const SEEN_KEY="updatelists_seen";
+
+const SVG_OPEN='<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">';
+const ICON_COPY=SVG_OPEN+'<rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V4A1.5 1.5 0 0 0 9 2.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg>';
+const ICON_OK=SVG_OPEN+'<path d="M3 8.5l3.2 3.2L13 4.8"/></svg>';
+const ICON_ERR=SVG_OPEN+'<path d="M4 4l8 8M12 4l-8 8"/></svg>';
 
 const sites=[
 {name:"Blackjack Solitaire",repo:"Blackjack-Solitaire",files:[{label:"Blackjack Solitaire",url:HOST+"blackjacksolitaire.txt"}]},
@@ -99,9 +113,11 @@ real.forEach(s=>s.files.forEach(f=>allFiles.push({s:s,f:f})));
 const tabs=document.getElementById("tabs");
 const list=document.getElementById("list");
 const repo=document.getElementById("repo");
+const tip=document.getElementById("tip");
 const cache={};
 const data={};
 let cur=0;
+let tipEl=null;
 
 let seen={};
 let fresh=true;
@@ -118,6 +134,38 @@ fresh=false;
 
 function saveSeen(){
 try{localStorage.setItem(SEEN_KEY,JSON.stringify(seen))}catch(e){}
+}
+
+function placeTip(el){
+const r=el.getBoundingClientRect();
+const w=tip.offsetWidth;
+const h=tip.offsetHeight;
+let x=r.left+r.width/2-w/2;
+x=Math.max(8,Math.min(x,window.innerWidth-w-8));
+let y=r.bottom+6;
+if(y+h>window.innerHeight-8)y=r.top-h-6;
+tip.style.left=x+"px";
+tip.style.top=y+"px";
+}
+
+function showTip(el){
+tipEl=el;
+tip.textContent=el.dataset.tip;
+placeTip(el);
+tip.classList.add("on");
+}
+
+function hideTip(){
+tipEl=null;
+tip.classList.remove("on");
+}
+
+function setTip(el,text){
+el.dataset.tip=text;
+if(tipEl===el){
+tip.textContent=text;
+placeTip(el);
+}
 }
 
 function esc(s){
@@ -189,8 +237,8 @@ return REPO_BASE+s.repo+"/commit/"+encodeURIComponent(e.hash);
 
 function rowHtml(e,s,tag){
 return '<div class="row">'+
-'<span title="'+esc(full(e))+'">'+esc(rel(e.t)||e.date)+'</span>'+
-'<span class="hc"><a href="'+commitUrl(s,e)+'" target="_blank" rel="noopener"><code>'+esc(e.hash.slice(0,7))+'</code></a><button class="cp" data-h="'+esc(e.hash)+'">Copy</button></span>'+
+'<span data-tip="'+esc(full(e))+'">'+esc(rel(e.t)||e.date)+'</span>'+
+'<span class="hc"><a href="'+commitUrl(s,e)+'" target="_blank" rel="noopener"><code>'+esc(e.hash.slice(0,7))+'</code></a><button class="cp" data-h="'+esc(e.hash)+'" data-tip="Copy hash" aria-label="Copy hash">'+ICON_COPY+'</button></span>'+
 '<span>'+esc(e.ver)+'</span>'+
 '<span>'+(tag?'<span class="tg">'+esc(tag)+'</span>':'')+esc(e.msg)+'</span>'+
 '</div>';
@@ -282,6 +330,7 @@ refreshBadges();
 function show(i){
 cur=i;
 const s=sites[i];
+hideTip();
 
 [...tabs.children].forEach((b,j)=>{
 b.classList.toggle("on",i===j);
@@ -396,11 +445,32 @@ list.addEventListener("click",e=>{
 const b=e.target.closest?e.target.closest(".cp"):null;
 if(!b)return;
 copyText(b.dataset.h,b).then(ok=>{
-b.textContent=ok?"Copied":"Failed";
+b.innerHTML=ok?ICON_OK:ICON_ERR;
+b.classList.toggle("ok",ok);
+setTip(b,ok?"Copied":"Failed");
 clearTimeout(b._t);
-b._t=setTimeout(()=>{b.textContent="Copy"},1200);
+b._t=setTimeout(()=>{
+b.innerHTML=ICON_COPY;
+b.classList.remove("ok");
+setTip(b,"Copy hash");
+},1200);
 });
 });
+
+list.addEventListener("scroll",hideTip,{passive:true});
+
+document.addEventListener("mouseover",e=>{
+const el=e.target.closest?e.target.closest("[data-tip]"):null;
+if(el)showTip(el);
+else if(tipEl)hideTip();
+});
+
+document.addEventListener("mouseout",e=>{
+if(!e.relatedTarget)hideTip();
+});
+
+window.addEventListener("blur",hideTip);
+window.addEventListener("resize",hideTip);
 
 document.getElementById("exmd").onclick=()=>exportCurrent(true);
 document.getElementById("extxt").onclick=()=>exportCurrent(false);
