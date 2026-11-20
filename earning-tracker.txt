@@ -22,3 +22,4 @@
 11/16/26 44b73fc642ae8f6e4c37fd73d5fef38ab3775e0f 3.10 Prioritized localStorage darkMode over saved settings darkMode when loading data.
 11/17/26 058df37e96f471483a6c3f746fc1228b328c4bd5 3.11 Fixed theme cross plat
 11/18/26 b516cb6058929d7efa44d57f72a3054a02e288c3 3.12 Added update number in settings, toggle coworkers page, remove subtitles, pay raise model removed, new lotto favicon, use up and down arrows to cycle thru left side pages
+11/20/26 0f6d0b7ff998a0295935c5f7864b7c945cf6a145 3.13 Removed some subtitles, slight blur on background when opening models, conformation for deleting shifts, custom dropdowns, removed calendar button on shifts page, be able to attach receipts on tithing
