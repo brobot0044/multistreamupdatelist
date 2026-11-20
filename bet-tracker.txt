@@ -6,5 +6,4 @@
 11/13/26 94af5ecf24ae719eeb2cc052742e708dbf89c1ed 1.4 Added Supabase library and authentication session verification with multi-factor authentication checks, hid the page body until authentication succeeds, redirected unauthenticated or signed-out users to the login page, and removed the inline dark-mode initialization script from the document head.
 
 11/16/26 0fd6fbf039ad062ba34271f76cbd643f82ef1a08 2.0 Added all, sports, and casino scope filters, added a live scores widget, added casino session tracking and free bet options, turned settings into a modal with account and two-factor authentication controls, and removed the print slip feature and standalone settings page.
-
-11/16/26 823b262fb216da23a11b347654461cec680f4e55 3.0 Added Supabase cloud persistence and legacy localStorage migration, added darkMode localStorage caching, added pagination to the bets table and arrow key page navigation on the bets page, and locked desktop layout to a single non-scrolling viewport with tighter spacing and table row fitting.
+11/16/26 823b262fb216da23a11b347654461cec680f4e55 2.1 Added Supabase cloud persistence and legacy localStorage migration, added darkMode localStorage caching, added pagination to the bets table and arrow key page navigation on the bets page, and locked desktop layout to a single non-scrolling viewport with tighter spacing and table row fitting.
