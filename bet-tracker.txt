@@ -1,8 +1,10 @@
-11/5/26  c1f635f866455d52423a3fc16900ee55ad9f816d 0.0
-11/6/26  d26a4832f33c81a91e4518208cc1865215859350 0.0
-11/6/26  713c42e7cb3bb4e01be5e598506522e8af4d0966 0.0
-11/9/26  8e1ec25dad96f517d81b1c582d07f0686cae4051 0.0
-11/13/26 e35d8ffff1a991de509d0c17b54bb65e3e4c12f3 0.0
-11/13/26 94af5ecf24ae719eeb2cc052742e708dbf89c1ed 0.0
-11/16/26 0fd6fbf039ad062ba34271f76cbd643f82ef1a08 0.0
-11/16/26 823b262fb216da23a11b347654461cec680f4e55 0.0
+11/5/26  c1f635f866455d52423a3fc16900ee55ad9f816d 1.0 First push of Bet-Tracker
+11/6/26  d26a4832f33c81a91e4518208cc1865215859350 1.1 Changed Lotto Tracker to Lottery Tracker.
+11/6/26  713c42e7cb3bb4e01be5e598506522e8af4d0966 1.2 Added Print Slip buttons, added chart tooltips and red negative segments, added clicking recent bet status pills to cycle status.
+11/9/26  8e1ec25dad96f517d81b1c582d07f0686cae4051 1.21 Pasted earning tracker as mistake
+11/13/26 e35d8ffff1a991de509d0c17b54bb65e3e4c12f3 1.3 Added a link to Spending Tracker in the Other Tools sidebar section, added a print slip button to the Dashboard and Statistics pages, added status pills to recent bets on the Dashboard that cycle status when clicked, added a Duplicate button to bet rows, and added an inline tooltip to charts.
+11/13/26 94af5ecf24ae719eeb2cc052742e708dbf89c1ed 1.4 Added Supabase library and authentication session verification with multi-factor authentication checks, hid the page body until authentication succeeds, redirected unauthenticated or signed-out users to the login page, and removed the inline dark-mode initialization script from the document head.
+
+11/16/26 0fd6fbf039ad062ba34271f76cbd643f82ef1a08 2.0 Added all, sports, and casino scope filters, added a live scores widget, added casino session tracking and free bet options, turned settings into a modal with account and two-factor authentication controls, and removed the print slip feature and standalone settings page.
+
+11/16/26 823b262fb216da23a11b347654461cec680f4e55 3.0 Added Supabase cloud persistence and legacy localStorage migration, added darkMode localStorage caching, added pagination to the bets table and arrow key page navigation on the bets page, and locked desktop layout to a single non-scrolling viewport with tighter spacing and table row fitting.
