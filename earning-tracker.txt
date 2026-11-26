@@ -27,3 +27,5 @@
 11/23/26 52d2d25b4787b5a62d38f863b6185bdaf7fd8c54 3.15 Unpaid and Paid breaks
 11/26/26 894cfa3bf81db9a9ccce37f1ce9c3cd987b8f8fc 3.16 Added a tithing toggle, better copyright on models, better pay raise model, auto update the update number in settings
 11/26/26 8eef7480d2eafd4b2d19eda82d26c957919932d1 3.17 Made the copyright more visible and removed update model
+
+11/26/26 5324bf8ccb1b9ba5d02285c72e9708c9d91a455f 4.0 Huge changes with mobile design, Added a bottom tab bar that respects the Show/Hide toggles and moved Settings to a gear in the top bar with Other Tools inside it, turned shifts and paychecks into compact tap-to-expand cards, redesigned Overview with a green Next Paycheck hero card, a swipeable stats row, a trimmed pay period card and one-line recent shifts, added a floating Log Shift button on Overview and Shifts, enlarged tap targets and spacing, and hid the floating copyright on mobile since it still shows in the Settings footer.
