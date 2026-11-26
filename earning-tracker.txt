@@ -25,3 +25,4 @@
 11/20/26 0f6d0b7ff998a0295935c5f7864b7c945cf6a145 3.13 Removed some subtitles, slight blur on background when opening models, conformation for deleting shifts, custom dropdowns, removed calendar button on shifts page, be able to attach receipts on tithing
 11/20/26 b3a76c5683fb1871ee12316a91e9910c5b29e04a 3.14 Dot between privacy and terms, copyright in settings, light mode shows copyright on models, c on calendar takes you to table, fixed other tools height with coworker toggle
 11/23/26 52d2d25b4787b5a62d38f863b6185bdaf7fd8c54 3.15 Unpaid and Paid breaks
+11/26/26 894cfa3bf81db9a9ccce37f1ce9c3cd987b8f8fc 3.16 Added a tithing toggle, better copyright on models, better pay raise model, auto update the update number in settings
