@@ -30,3 +30,4 @@
 
 11/26/26 5324bf8ccb1b9ba5d02285c72e9708c9d91a455f 4.0 Huge changes with mobile design, Added a bottom tab bar that respects the Show/Hide toggles and moved Settings to a gear in the top bar with Other Tools inside it, turned shifts and paychecks into compact tap-to-expand cards, redesigned Overview with a green Next Paycheck hero card, a swipeable stats row, a trimmed pay period card and one-line recent shifts, added a floating Log Shift button on Overview and Shifts, enlarged tap targets and spacing, and hid the floating copyright on mobile since it still shows in the Settings footer.
 11/26/26 e948083ab81e036c55adf67c8e8e971bdac2d10d 4.01 Fixed settings not opening, and bottom bar on mobile, and on mobile the icon top right
+11/26/26 05acb67bdaef0f50e6ab47d34edcb0ed22f25d53 4.1 Changed some things on mobile and fixed settings not opening and add sounds
