@@ -33,3 +33,4 @@
 11/26/26 05acb67bdaef0f50e6ab47d34edcb0ed22f25d53 4.1 Changed some things on mobile and fixed settings not opening and add sounds
 11/26/26 1b4744559af2d4e26638555da7d5e9b2e6690c4a 4.1.1 Fixed mobile top bar
 11/26/26 ab53ec2d7f6f1458c07d9b5ca11b50a76672790a 4.2 Added other tools to bottom toolbar on mobile
+11/28/26 4910027469b96bd32c1130bc2b8bd3beb3a5e951 4.3 Added am and pm on logging shifts, moved h in shifts closer to the number, follow device theme and save theme in backend
