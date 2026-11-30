@@ -9,3 +9,6 @@
 11/13/26 b832f17aaf54224f48f6fa87e9f9a92867143671 2.5 Added Supabase script and client initialization, added auth-pending style to hide body until checked, added session and MFA level check redirecting to login, added sign-out listener, and removed the inline dark mode check in the head.
 11/13/26 3ab7942995ab9a23b543969cd6cbd123a2899de5 2.6 Added Supabase app_data cloud sync and saving, added an Investments page and tracker, moved Categories into a toggle inside Transactions, turned Settings into an accordion modal with account info, 2FA management, sign out, and theme sync, and added a clickable brand logo to go to Dashboard.
 11/13/26 09c5441d0d6e601168938ba901fddbd95cd52df0 2.7 Added 2FA status and light/dark segmented theme buttons in settings, and added pagination and a side-by-side allocation and holdings layout on the investments page.
+11/29/26 ddc8c8a8f9315a4a5eb91e50e2ae3542eba65d58 2.8 No notifcation for monthly budget, removed all subtitles on all pages, new lotto favicon, made monthly budget bigger
+
+11/29/26 3e2fda0c49450616c8739b98fc0cf8485bb18c0e 3.0 Added PWA support, bottom row for mobile and lots of other changes to follow earning tracker, save theme to backened
