@@ -17,3 +17,4 @@
 11/29/26 1eb327f422da2038e994bd28b461b25543ca7b68 4.0 Fixed hiding side tools, recurring subscriptions changes, trend chart, be able to split transactions across multiple categories, rename a merchant on every purchase, calendar view per day, budget rollover, debt tracker, hide amounts in public
 11/30/26 455a305893ee13da51dafee98dc504f3d0597a37 4.1 No notifications on dashboard all moved to new notification button at top right will add to other tools later, sounds save to backend, hide amounts moved to settings, no scroll on goals and fixed a bug with goals, model changes based off the investment
 11/30/26 501f16302dcdb2a2c1f61a24667319786ed48b4b 4.2 Moved notification button so its not interfering with anything, add more notifications, be able to toggle notifications in settings, new sound for notifications 
+11/30/26 9b039a3f46140a660e64691f52886a23fe9bc1cb 4.2.1 Fixed a bug in code breaking everything
