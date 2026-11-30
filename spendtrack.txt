@@ -12,3 +12,4 @@
 11/29/26 ddc8c8a8f9315a4a5eb91e50e2ae3542eba65d58 2.8 No notifcation for monthly budget, removed all subtitles on all pages, new lotto favicon, made monthly budget bigger
 
 11/29/26 3e2fda0c49450616c8739b98fc0cf8485bb18c0e 3.0 Added PWA support, bottom row for mobile and lots of other changes to follow earning tracker, save theme to backened
+11/29/26 47ac6220fe189ced5ef09de5df92cc8edc23997a 3.1 Added custom dropdowns, two click delete, undo toast, show/hide toggles, sounds, up/down keybinds, some minor fixes and made it look cleaner on mobile
