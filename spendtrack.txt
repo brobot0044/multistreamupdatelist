@@ -14,4 +14,5 @@
 11/29/26 3e2fda0c49450616c8739b98fc0cf8485bb18c0e 3.0 Added PWA support, bottom row for mobile and lots of other changes to follow earning tracker, save theme to backened
 11/29/26 47ac6220fe189ced5ef09de5df92cc8edc23997a 3.1 Added custom dropdowns, two click delete, undo toast, show/hide toggles, sounds, up/down keybinds, some minor fixes and made it look cleaner on mobile
 
-11/29/26  4.0 Fixed hiding side tools, recurring subscriptions changes, trend chart, be able to split transactions across multiple categories, rename a merchant on every purchase, calendar view per day, budget rollover, debt tracker, hide amounts in public
+11/29/26 1eb327f422da2038e994bd28b461b25543ca7b68 4.0 Fixed hiding side tools, recurring subscriptions changes, trend chart, be able to split transactions across multiple categories, rename a merchant on every purchase, calendar view per day, budget rollover, debt tracker, hide amounts in public
+11/30/26 455a305893ee13da51dafee98dc504f3d0597a37 4.1 No notifications on dashboard all moved to new notification button at top right will add to other tools later, sounds save to backend, hide amounts moved to settings, no scroll on goals and fixed a bug with goals, model changes based off the investment
