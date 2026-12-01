@@ -21,3 +21,5 @@
 11/30/26 762dae71731e5e388fbb08f5a56304256d139df0 4.2.2 Settings fix?
 11/30/26 b45da4dc9a80917ce73452b1e90df046207b6534 4.2.3 Setting fix?
 12/1/26  55b26a546e70f0e29d83e65aeb2cc51c7437ade6 4.3 Key bind for notification and calendar, able to send notifications from sql, changed dashboard to overview text, hover over pie chart shows the section, no scroll on calendar and made it look better 
+
+12/1/26  f3f2e38445944a289c31f898f7f3d75cafb40c12 5.0 Added notifications on PWA send to main notifications. Fixed bug that broke the whole site
