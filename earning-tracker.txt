@@ -35,3 +35,5 @@
 11/26/26 ab53ec2d7f6f1458c07d9b5ca11b50a76672790a 4.2 Added other tools to bottom toolbar on mobile
 11/28/26 4910027469b96bd32c1130bc2b8bd3beb3a5e951 4.3 Added am and pm on logging shifts, moved h in shifts closer to the number, follow device theme and save theme in backend
 11/30/26 041ccf1e9d2bc42185170e86d85e92980dae8e29 4.4 Added Gym Tracker to other tools
+
+12/2/26  104f2f0899c6c639430dad6119986ca8eb29fbe7 5.0 Added notifications, be able to edit paychecks, fixed uploading data, deduction breakdown on taxes, payday notifications and other notifications 
