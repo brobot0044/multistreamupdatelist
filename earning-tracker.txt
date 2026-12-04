@@ -37,3 +37,4 @@
 11/30/26 041ccf1e9d2bc42185170e86d85e92980dae8e29 4.4 Added Gym Tracker to other tools
 
 12/2/26  104f2f0899c6c639430dad6119986ca8eb29fbe7 5.0 Added notifications, be able to edit paychecks, fixed uploading data, deduction breakdown on taxes, payday notifications and other notifications 
+12/4/26  1f46af602cdd724d1cc7c50d4e3bda036cd0698a 5.1 Added a optional pin on mobile, be able to change your password, signing out of other sessions, be able to delete your account
