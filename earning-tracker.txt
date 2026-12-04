@@ -39,3 +39,4 @@
 12/2/26  104f2f0899c6c639430dad6119986ca8eb29fbe7 5.0 Added notifications, be able to edit paychecks, fixed uploading data, deduction breakdown on taxes, payday notifications and other notifications 
 12/4/26  1f46af602cdd724d1cc7c50d4e3bda036cd0698a 5.1 Added a optional pin on mobile, be able to change your password, signing out of other sessions, be able to delete your account
 12/4/26  26fe37a2ae6ec44aeaf82f3fe17e4fce59a214ba 5.2 Made changing password make you input your old one and a 2fa if you have one
+12/4/26  f986f852e51c2ec01b20caabe19470da9d521672 5.3 Added Deduction percentages, better password reset, moved some things in settings to make it cleaner looking
