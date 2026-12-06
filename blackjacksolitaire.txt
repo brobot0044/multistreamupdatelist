@@ -54,3 +54,5 @@
 11/14/26 f70ceea5f3c11edf6b1ce0c13a598739dbdfc790 7.14 Fixed gamble open button, fixed cards not showing preview on spin on gamble case, changed emojis to real icons, fixed animaition for all cards skins to not reset on click
 11/15/26 e99c8d1d936cde63a96a421b83938815b549331b 7.15 Added Ratatouille case
 12/5/26  dc250b8c27c2ba6356c3f6b2ae4e8c6ff9928206 7.16 Added a finished tag on cases, retired thanksgiving case, fixed audio being delayed, added a limited edition 2011 Jupiter incident case 
+
+12/6/26  ac0a924baace95aee7a3467e6ba898b520d6face 8.0 Added mobile support with PWA, new mobile look and feel, added light mode, add update version and copyright in settings model, made copyright visible on models, fixed cases with more items have it start on the top instead of auto going to the bottom, shorted the animation of the daily spin, merged wipe data with account rec/data, fixed settings close open back to main settings, added sexy music, changed copyright to send to correct link
