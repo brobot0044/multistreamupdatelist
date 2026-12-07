@@ -57,3 +57,4 @@
 
 12/6/26  ac0a924baace95aee7a3467e6ba898b520d6face 8.0 Added mobile support with PWA, new mobile look and feel, added light mode, add update version and copyright in settings model, made copyright visible on models, fixed cases with more items have it start on the top instead of auto going to the bottom, shorted the animation of the daily spin, merged wipe data with account rec/data, fixed settings close open back to main settings, added sexy music, changed copyright to send to correct link
 12/6/26  8c6412757e41705b2bcaf6b872cb63c648084e73 8.1 Added two new songs a normal one and a Christmas one that will only be able to get in the upcoming Christmas case, auto update in settings, music volume toggle, more captcha error messages
+12/6/26  15929f50558fbdd4c864d2371e4a65e2ae70e62e 8.2 Added another music track called "Stillness", changed announcements from github to sql, Christmas theme to the site with toggle in settings
