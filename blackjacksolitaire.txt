@@ -63,3 +63,4 @@
 12/8/26  d93370541a86536b2c23f9e091ad0a4e6415d137 8.5 Added Christmas case with 22 items, added two more songs, fixed bug fixes and advent calendar hiding
 12/9/26  a5bdc3b87e7118968566ca29f74329e4ff21f0c9 8.6 Settings revamp made everything way better, add a new Christmas song Frosted Hearts and tweaked Winter joy and Rudolph, add Sunlit Trail, redid stillness
 12/9/26  30d6b62ee5886c3479ad41a18411c69f7f8094c3 8.7 Made open again after opening a case be at the same spot always, added another song Palm Plazza, and add a profile avatar and a profile deco to gamble case for fun
+12/9/26  0a4c6d7a6c676d5c889312f5a73388d1452e1845 8.8 Made the sorting in inventory be based off % of getting the item, add another song named Hopscotch Hills
