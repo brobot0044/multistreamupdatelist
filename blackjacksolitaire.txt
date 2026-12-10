@@ -61,3 +61,4 @@
 12/7/26  584363ba40ff76d4afe01ef29e750f405cac8231 8.3 Added an advent calendar, add a new banner and card background and song for advent calendar, custom music dropdown with a music disc near the name
 12/8/26  a144b0b920072f9255107ce0726a8fe285332c21 8.4 Now playing music bottom left, be able to toggle repeat the current song or cycle, Custom icons for cases instead of emojis, removed some subtitles, PWA notification for a new daily game
 12/8/26  d93370541a86536b2c23f9e091ad0a4e6415d137 8.5 Added Christmas case with 22 items, added two more songs, fixed bug fixes and advent calendar hiding
+12/9/26  a5bdc3b87e7118968566ca29f74329e4ff21f0c9 8.6 Settings revamp made everything way better, add a new Christmas song Frosted Hearts and tweaked Winter joy and Rudolph, add Sunlit Trail, redid stillness
