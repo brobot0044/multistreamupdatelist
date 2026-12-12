@@ -65,3 +65,4 @@
 12/9/26  30d6b62ee5886c3479ad41a18411c69f7f8094c3 8.7 Made open again after opening a case be at the same spot always, added another song Palm Plazza, and add a profile avatar and a profile deco to gamble case for fun
 12/9/26  0a4c6d7a6c676d5c889312f5a73388d1452e1845 8.8 Made the sorting in inventory be based off % of getting the item, add another song named Hopscotch Hills
 12/10/26 d086ffdb608d29ef1366652c62b603f90ed12427 8.9 Be able to sort for Avatars Rings Backgrounds and Deco, added 2 month celebration case, added wiki button in settings, made the update version the same color, made songs not show in inventory
+12/11/26 4dc2a2b2df09a3c3132228c6982c7a447982ca48 8.10 Made cycle fade and shuffle, free cases open first, fixed spamming open again closing model, after finishing a case it gives you a toast notification, fixed music disc spinning resetting, resorted the songs order, added two new songs "Dealer's Choice" and "Merry Christmas"
