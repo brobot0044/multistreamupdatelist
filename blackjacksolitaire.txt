@@ -69,3 +69,4 @@
 12/14/26 185dba68023f268eb66a1469f5fbee082d846596 8.11 Added more Christmas styling on pop-ups and lucky spin, made bigger prizes on lucky spin, added link buttons on announcements, retired Dark Fantasy and Ratatouille cases, added Splashdown Plaza song at LV10, merged Royal and Nature into Premium Case, merged Mythic and Cyber into Ultimate Case, updated and grouped song tags, removed music disc symbols, added 5 animated name colors, changed Name Color Case odds, made Rainbow the rarest, updated New Year's, Jupiter and 2 Month case icons, redesigned Lava and Inferno skins
 12/14/26 d2f3e1d4bbfeddbe140ed2abb0f03c9b0dcda6c2 8.12 Changed some things with the announcement
 12/14/26 886376e22195ce6aa9bd646b849349bdb4252918 8.13 Fixed Splashdown Plaza to sound the same as Krillion
+12/17/26 9fbc3de8792f3552b2cce7fdcc19f7b0275387c5 8.14 Fixed some vanuralites, fixed a link sending to my old github page, fixed new years case time 
