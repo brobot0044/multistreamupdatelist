@@ -70,3 +70,5 @@
 12/14/26 d2f3e1d4bbfeddbe140ed2abb0f03c9b0dcda6c2 8.12 Changed some things with the announcement
 12/14/26 886376e22195ce6aa9bd646b849349bdb4252918 8.13 Fixed Splashdown Plaza to sound the same as Krillion
 12/17/26 9fbc3de8792f3552b2cce7fdcc19f7b0275387c5 8.14 Fixed some vanuralites, fixed a link sending to my old github page, fixed new years case time 
+
+12/17/26 679e09adb77dc45939301cc788f8756874c4e0a3 9.0 Bug fixes and vanuralites patches! Fixed a bug with Account Data Carryover Between Different Users, fixed vulnerablitie add_xp is open to anyone, fixed vulnerablitie Advent re-claim, blocked users from claiming every single achievement instantly, Quest progress is client-sent, stopped people from spamming the logs, Made sessions table save better, block other users that have someone's recovery code auto log them out or wipe them, fixed some things with downloading your data
