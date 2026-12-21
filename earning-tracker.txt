@@ -41,3 +41,4 @@
 12/4/26  26fe37a2ae6ec44aeaf82f3fe17e4fce59a214ba 5.2 Made changing password make you input your old one and a 2fa if you have one
 12/4/26  f986f852e51c2ec01b20caabe19470da9d521672 5.3 Added Deduction percentages, better password reset, moved some things in settings to make it cleaner looking
 12/4/26  84544f009f26a49de6c4389816b92cb78bb04471 5.3.1 Fixed pay raises and deductions not opening, removed old app lock new one in account dropdown
+12/20/26 7c3a751e13a60673056fe9452d9551ae4639c318 5.4 Tax deductions auto fill, be able to change the amount paid per shift for more accurate pay, be able to log seconds, tax deductions hover over, be able to add tips to shifts, opening shifts tab opens on table, am switches to pm if you use pm more 
